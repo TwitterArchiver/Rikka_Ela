@@ -1,0 +1,321 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1418942200457662477",
+    "conversation_id": "2122485369341989142",
+    "created_at": "2026-11-17T22:07:29.000Z",
+    "display_text_range": [
+      16,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T23:07:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122813905407815919"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1569463167381815296",
+          "start": 0,
+          "username": "MerryIsATurron"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122813905407815919",
+    "in_reply_to_user_id": "1569463167381815296",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122485369341989142",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@MerryIsATurron 这就是我们BME的博士Trans们要做基因编辑实验的理由啊😋"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1418942200457662477",
+        "conversation_id": "2122485369341989142",
+        "created_at": "2026-11-17T22:07:29.000Z",
+        "display_text_range": [
+          16,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T23:07:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122813905407815919"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1569463167381815296",
+              "start": 0,
+              "username": "MerryIsATurron"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122813905407815919",
+        "in_reply_to_user_id": "1569463167381815296",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122485369341989142",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MerryIsATurron 这就是我们BME的博士Trans们要做基因编辑实验的理由啊😋"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1569463167381815296",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to makeup, perfumes and skin care",
+              "id": "1557696505548394496",
+              "name": "Beauty, Cosmetic & Personal Care Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Beauty",
+              "id": "850395585941086209",
+              "name": "Beauty"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Behavior around beauty",
+              "id": "1006275796472815619",
+              "name": "Behavior around beauty"
+            }
+          }
+        ],
+        "conversation_id": "2122485369341989142",
+        "created_at": "2026-11-17T00:22:00.000Z",
+        "display_text_range": [
+          0,
+          250
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T01:22:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122485369341989142"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/_soulscribe/st…",
+              "end": 274,
+              "expanded_url": "https://twitter.com/_soulscribe/status/2121679212348084525",
+              "start": 251,
+              "url": "https://t.co/3q8zJfE26B"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122485369341989142",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 59,
+          "impression_count": 13514,
+          "like_count": 874,
+          "quote_count": 1,
+          "reply_count": 36,
+          "retweet_count": 100
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121679212348084525",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "existen las mujeres con tetas y caderas pequeñas\n\nmenopausia, intersexuales, mujeres que nacen sin genitales funcionales o que pierden su funcionalidad\n\nejemplo MUY exagerado para que los pendejos como tu puedan notar aunque sea un par de diferencias https://t.co/3q8zJfE26B"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-07-24T14:32:49.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "FR",
+              "full_name": "France",
+              "geo": {
+                "coordinates": [
+                  2.0,
+                  46.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "UoN | Chemistry and Biomedical Engineering | Deutsch／Français／English／中文 | 里号@Rika202601｜❤️@OnlyFoFemboy ｜https://t.co/SkIEbWWWI1",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 88,
+                "start": 77,
+                "username": "Rika202601"
+              },
+              {
+                "end": 104,
+                "start": 91,
+                "username": "OnlyFoFemboy"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/rika10709",
+                "end": 129,
+                "expanded_url": "https://ngl.link/rika10709",
+                "start": 106,
+                "url": "https://t.co/SkIEbWWWI1"
+              }
+            ]
+          }
+        },
+        "id": "1418942200457662477",
+        "is_identity_verified": false,
+        "location": "France",
+        "most_recent_tweet_id": "2122813905407815919",
+        "name": "Rika☁️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1418942200457662477/1791201732",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117651099922419712/NMfik2rX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7648,
+          "following_count": 3824,
+          "like_count": 90263,
+          "listed_count": 9,
+          "media_count": 536,
+          "tweet_count": 11302
+        },
+        "url": "",
+        "username": "Rikka_Ela",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-09-12T23:09:29.000Z",
+        "description": "soy bigenero  y bisexual\n\nsoy novia de @celestececl\n\nmanden weas en la  strawpage porfi",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 51,
+                "start": 39,
+                "username": "celestececl"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "nosequeponerwiwiwi.straw.page",
+                "end": 23,
+                "expanded_url": "https://nosequeponerwiwiwi.straw.page",
+                "start": 0,
+                "url": "https://t.co/Tsju4sOYq8"
+              }
+            ]
+          }
+        },
+        "id": "1569463167381815296",
+        "is_identity_verified": false,
+        "location": "comiendome a celeste",
+        "most_recent_tweet_id": "2122807532213227575",
+        "name": "Merry 🏳️‍⚧️",
+        "pinned_tweet_id": "2094269892572614875",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1569463167381815296/1790559439",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116730433471721472/LJVYUgCs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2461,
+          "following_count": 1699,
+          "like_count": 341426,
+          "listed_count": 10,
+          "media_count": 14859,
+          "tweet_count": 141988
+        },
+        "url": "https://t.co/Tsju4sOYq8",
+        "username": "MerryIsATurron",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

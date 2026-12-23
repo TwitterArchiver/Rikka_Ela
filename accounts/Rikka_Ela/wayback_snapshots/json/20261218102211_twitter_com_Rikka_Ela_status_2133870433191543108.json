@@ -1,0 +1,260 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1418942200457662477",
+    "conversation_id": "2133851143843500434",
+    "created_at": "2026-12-18T10:22:11.000Z",
+    "display_text_range": [
+      13,
+      69
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-18T11:22:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133870433191543108"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "4677053179",
+          "start": 0,
+          "username": "Nohomework0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133870433191543108",
+    "in_reply_to_user_id": "4677053179",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133851143843500434",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Nohomework0 国内高校教职太卷了，接受硕士教职的要么就是新西兰地区的本科或者中部地区的大专，其他地方基本上一律要博士还看你成果"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1418942200457662477",
+        "conversation_id": "2133851143843500434",
+        "created_at": "2026-12-18T10:22:11.000Z",
+        "display_text_range": [
+          13,
+          69
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T11:22:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133870433191543108"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "4677053179",
+              "start": 0,
+              "username": "Nohomework0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133870433191543108",
+        "in_reply_to_user_id": "4677053179",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133851143843500434",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Nohomework0 国内高校教职太卷了，接受硕士教职的要么就是新西兰地区的本科或者中部地区的大专，其他地方基本上一律要博士还看你成果"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "4677053179",
+        "conversation_id": "2133851143843500434",
+        "created_at": "2026-12-18T09:05:32.000Z",
+        "display_text_range": [
+          0,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T10:05:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133851143843500434"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/fred834567/sta…",
+              "end": 56,
+              "expanded_url": "https://twitter.com/fred834567/status/2133819562135314944",
+              "start": 33,
+              "url": "https://t.co/3fimNXMk4x"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133851143843500434",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 184,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133819562135314944",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "说反了，博士现在不卷的，想当老师的，你得去小城市，去西藏，新疆。 https://t.co/3fimNXMk4x"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-07-24T14:32:49.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "FR",
+              "full_name": "France",
+              "geo": {
+                "coordinates": [
+                  2.0,
+                  46.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "UoN | Chemistry and Biomedical Engineering | Deutsch／Français／English／中文 | 里号@Rika202601｜❤️@OnlyFoFemboy ｜https://t.co/SkIEbWWWI1",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 88,
+                "start": 77,
+                "username": "Rika202601"
+              },
+              {
+                "end": 104,
+                "start": 91,
+                "username": "OnlyFoFemboy"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/rika10709",
+                "end": 129,
+                "expanded_url": "https://ngl.link/rika10709",
+                "start": 106,
+                "url": "https://t.co/SkIEbWWWI1"
+              }
+            ]
+          }
+        },
+        "id": "1418942200457662477",
+        "is_identity_verified": false,
+        "location": "France",
+        "most_recent_tweet_id": "2133870433191543108",
+        "name": "Rika☁️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1418942200457662477/1791201732",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117651099922419712/NMfik2rX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7762,
+          "following_count": 3862,
+          "like_count": 92098,
+          "listed_count": 9,
+          "media_count": 563,
+          "tweet_count": 11766
+        },
+        "url": "",
+        "username": "Rikka_Ela",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-12-30T07:53:28.000Z",
+        "description": "万年单身但也不要和你在一起/告诉你不为人知的故事/不线下游玩/不加vx/我一点也不可爱/喜欢看樱桃小丸子/只狼，怪猎玩家/独立游戏爱好者/键政人远离，否则block/年糕精灵/推特最尊重学历的人",
+        "id": "4677053179",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2133869333663404494",
+        "name": "双层牛肉汉堡",
+        "pinned_tweet_id": "1277715332564545536",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/4677053179/1593285822",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1263655317541236736/CJJovtRL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5478,
+          "following_count": 4023,
+          "like_count": 16513,
+          "listed_count": 35,
+          "media_count": 2279,
+          "tweet_count": 32356
+        },
+        "url": "",
+        "username": "Nohomework0",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,272 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1418942200457662477",
+    "conversation_id": "2133833688764871157",
+    "created_at": "2026-12-18T22:46:44.000Z",
+    "display_text_range": [
+      11,
+      72
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-18T23:46:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2134057807959695360"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "895057561",
+          "start": 0,
+          "username": "Char1es4k"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2134057807959695360",
+    "in_reply_to_user_id": "895057561",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133907487728562551",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Char1es4k 我觉得其实他prompt其实也没有做的很好，毕竟无限Token容错率太高了，不需要思考如何精炼省词的让AI快速理解你的意思"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1418942200457662477",
+        "conversation_id": "2133833688764871157",
+        "created_at": "2026-12-18T22:46:44.000Z",
+        "display_text_range": [
+          11,
+          72
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T23:46:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2134057807959695360"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "895057561",
+              "start": 0,
+              "username": "Char1es4k"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134057807959695360",
+        "in_reply_to_user_id": "895057561",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133907487728562551",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Char1es4k 我觉得其实他prompt其实也没有做的很好，毕竟无限Token容错率太高了，不需要思考如何精炼省词的让AI快速理解你的意思"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "895057561",
+        "conversation_id": "2133833688764871157",
+        "created_at": "2026-12-18T12:49:25.000Z",
+        "display_text_range": [
+          11,
+          74
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T13:49:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133907487728562551"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1418942200457662477",
+              "start": 0,
+              "username": "Rikka_Ela"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133907487728562551",
+        "in_reply_to_user_id": "1418942200457662477",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 105,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133833688764871157",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Rikka_Ela 但是xqc的prompt其实挺有启发的，现在的问题主要就是llm和人的意图对齐，你说得多就能把思维链暴露更多，输出也更满足需求"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-07-24T14:32:49.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "FR",
+              "full_name": "France",
+              "geo": {
+                "coordinates": [
+                  2.0,
+                  46.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "UoN | Chemistry and Biomedical Engineering | Deutsch／Français／English／中文 | 里号@Rika202601｜❤️@OnlyFoFemboy ｜https://t.co/SkIEbWWWI1",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 88,
+                "start": 77,
+                "username": "Rika202601"
+              },
+              {
+                "end": 104,
+                "start": 91,
+                "username": "OnlyFoFemboy"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/rika10709",
+                "end": 129,
+                "expanded_url": "https://ngl.link/rika10709",
+                "start": 106,
+                "url": "https://t.co/SkIEbWWWI1"
+              }
+            ]
+          }
+        },
+        "id": "1418942200457662477",
+        "is_identity_verified": false,
+        "location": "France",
+        "most_recent_tweet_id": "2134057807959695360",
+        "name": "Rika☁️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1418942200457662477/1791201732",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117651099922419712/NMfik2rX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7758,
+          "following_count": 3865,
+          "like_count": 92129,
+          "listed_count": 9,
+          "media_count": 563,
+          "tweet_count": 11775
+        },
+        "url": "",
+        "username": "Rikka_Ela",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-10-21T10:08:25.000Z",
+        "description": "🇩🇪🇺🇦🇮🇱🇭🇰🇹🇼|🚫☪️| ☭⃠ | 沪语, EN, DE | 键政&生活&学习shit post | Robot learning | Gastmitglied @CDU🎗",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 88,
+                "start": 84,
+                "username": "CDU"
+              }
+            ]
+          }
+        },
+        "id": "895057561",
+        "is_identity_verified": false,
+        "location": "Hessen, Deutschland",
+        "most_recent_tweet_id": "2134051823912698185",
+        "name": "Char1es",
+        "pinned_tweet_id": "1675524485200445442",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/895057561/1696636098",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1620068043421323266/p-I2utnq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 422,
+          "following_count": 1206,
+          "like_count": 99926,
+          "listed_count": 4,
+          "media_count": 2606,
+          "tweet_count": 13863
+        },
+        "url": "",
+        "username": "Char1es4k",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

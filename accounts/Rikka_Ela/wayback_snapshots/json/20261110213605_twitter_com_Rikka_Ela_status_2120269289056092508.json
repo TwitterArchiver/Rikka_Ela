@@ -1,0 +1,457 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1418942200457662477",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1306194644137439234",
+          "name": "University of British Columbia"
+        }
+      },
+      {
+        "domain": {
+          "description": "Colleges & universities around the world",
+          "id": "157",
+          "name": "Colleges & Universities"
+        },
+        "entity": {
+          "id": "1306194644137439234",
+          "name": "University of British Columbia"
+        }
+      },
+      {
+        "domain": {
+          "description": "Cities around the world",
+          "id": "156",
+          "name": "Cities"
+        },
+        "entity": {
+          "description": "Vancouver",
+          "id": "861946485511823361",
+          "name": "Vancouver"
+        }
+      },
+      {
+        "domain": {
+          "description": "States, provinces, or prefectures, like California or Fukushima Prefecture",
+          "id": "159",
+          "name": "States"
+        },
+        "entity": {
+          "description": "British Columbia",
+          "id": "861945613985775616",
+          "name": "British Columbia"
+        }
+      }
+    ],
+    "conversation_id": "2120269289056092508",
+    "created_at": "2026-11-10T21:36:05.000Z",
+    "display_text_range": [
+      0,
+      123
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T22:36:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120269289056092508"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/urban_horizons…",
+          "end": 147,
+          "expanded_url": "https://twitter.com/urban_horizonss/status/2118689759816196231",
+          "start": 124,
+          "url": "https://t.co/eY9ylWZxfY"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120269289056092508",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 2,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118689759816196231",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "为什么世界上会有温哥华这种地方😭😭😭\n从气候 diversity 宜居度 自然环境上…..\n温哥华简直就是极乐世界啊…..\n两年前在温哥华住了两个月….. 真的好毛绒呀….好温暖…好幸福…\n可惜UBC一辈子也不会要窝了…..怎么办呀….好想去…… https://t.co/eY9ylWZxfY"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 981,
+        "media_key": "3_2118689703478394880",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWcZD10bgAAD1zX.jpg",
+        "width": 736
+      },
+      {
+        "height": 1308,
+        "media_key": "3_2118689716468056064",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWcZEmNaAAAADCb.jpg",
+        "width": 736
+      },
+      {
+        "height": 1287,
+        "media_key": "3_2118689730556829696",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWcZFasboAAWalY.jpg",
+        "width": 736
+      },
+      {
+        "height": 981,
+        "media_key": "3_2118689745362735105",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWcZGR2b0AE1xo4.jpg",
+        "width": 736
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1418942200457662477",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1306194644137439234",
+              "name": "University of British Columbia"
+            }
+          },
+          {
+            "domain": {
+              "description": "Colleges & universities around the world",
+              "id": "157",
+              "name": "Colleges & Universities"
+            },
+            "entity": {
+              "id": "1306194644137439234",
+              "name": "University of British Columbia"
+            }
+          },
+          {
+            "domain": {
+              "description": "Cities around the world",
+              "id": "156",
+              "name": "Cities"
+            },
+            "entity": {
+              "description": "Vancouver",
+              "id": "861946485511823361",
+              "name": "Vancouver"
+            }
+          },
+          {
+            "domain": {
+              "description": "States, provinces, or prefectures, like California or Fukushima Prefecture",
+              "id": "159",
+              "name": "States"
+            },
+            "entity": {
+              "description": "British Columbia",
+              "id": "861945613985775616",
+              "name": "British Columbia"
+            }
+          }
+        ],
+        "conversation_id": "2120269289056092508",
+        "created_at": "2026-11-10T21:36:05.000Z",
+        "display_text_range": [
+          0,
+          123
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T22:36:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120269289056092508"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/urban_horizons…",
+              "end": 147,
+              "expanded_url": "https://twitter.com/urban_horizonss/status/2118689759816196231",
+              "start": 124,
+              "url": "https://t.co/eY9ylWZxfY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120269289056092508",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118689759816196231",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "为什么世界上会有温哥华这种地方😭😭😭\n从气候 diversity 宜居度 自然环境上…..\n温哥华简直就是极乐世界啊…..\n两年前在温哥华住了两个月….. 真的好毛绒呀….好温暖…好幸福…\n可惜UBC一辈子也不会要窝了…..怎么办呀….好想去…… https://t.co/eY9ylWZxfY"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118689703478394880",
+            "3_2118689716468056064",
+            "3_2118689730556829696",
+            "3_2118689745362735105"
+          ]
+        },
+        "author_id": "2079498556793319425",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Cities around the world",
+              "id": "156",
+              "name": "Cities"
+            },
+            "entity": {
+              "description": "Vancouver",
+              "id": "861946485511823361",
+              "name": "Vancouver"
+            }
+          },
+          {
+            "domain": {
+              "description": "States, provinces, or prefectures, like California or Fukushima Prefecture",
+              "id": "159",
+              "name": "States"
+            },
+            "entity": {
+              "description": "British Columbia",
+              "id": "861945613985775616",
+              "name": "British Columbia"
+            }
+          }
+        ],
+        "conversation_id": "2118689759816196231",
+        "created_at": "2026-11-06T12:59:36.000Z",
+        "display_text_range": [
+          0,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T13:59:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118689759816196231"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/nsrf0xlu6m",
+              "end": 54,
+              "expanded_url": "https://x.com/Urban_horizonss/status/2118689759816196231/photo/1",
+              "media_key": "3_2118689703478394880",
+              "start": 31,
+              "url": "https://t.co/nsrf0xlu6m"
+            },
+            {
+              "display_url": "pic.x.com/nsrf0xlu6m",
+              "end": 54,
+              "expanded_url": "https://x.com/Urban_horizonss/status/2118689759816196231/photo/1",
+              "media_key": "3_2118689716468056064",
+              "start": 31,
+              "url": "https://t.co/nsrf0xlu6m"
+            },
+            {
+              "display_url": "pic.x.com/nsrf0xlu6m",
+              "end": 54,
+              "expanded_url": "https://x.com/Urban_horizonss/status/2118689759816196231/photo/1",
+              "media_key": "3_2118689730556829696",
+              "start": 31,
+              "url": "https://t.co/nsrf0xlu6m"
+            },
+            {
+              "display_url": "pic.x.com/nsrf0xlu6m",
+              "end": 54,
+              "expanded_url": "https://x.com/Urban_horizonss/status/2118689759816196231/photo/1",
+              "media_key": "3_2118689745362735105",
+              "start": 31,
+              "url": "https://t.co/nsrf0xlu6m"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118689759816196231",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2118689703478394880"
+          },
+          {
+            "media_key": "3_2118689716468056064"
+          },
+          {
+            "media_key": "3_2118689730556829696"
+          },
+          {
+            "media_key": "3_2118689745362735105"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 2676,
+          "like_count": 170,
+          "quote_count": 2,
+          "reply_count": 1,
+          "retweet_count": 21
+        },
+        "reply_settings": "everyone",
+        "text": "Vancouver, British Columbia 🇨🇦 https://t.co/nsrf0xlu6m"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-07-24T14:32:49.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "FR",
+              "full_name": "France",
+              "geo": {
+                "coordinates": [
+                  2.0,
+                  46.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "UoN | Chemistry and Biomedical Engineering | Deutsch／Français／English／中文 | 里号@Rika202601｜❤️@OnlyFoFemboy ｜https://t.co/SkIEbWWWI1",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 88,
+                "start": 77,
+                "username": "Rika202601"
+              },
+              {
+                "end": 104,
+                "start": 91,
+                "username": "OnlyFoFemboy"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/rika10709",
+                "end": 129,
+                "expanded_url": "https://ngl.link/rika10709",
+                "start": 106,
+                "url": "https://t.co/SkIEbWWWI1"
+              }
+            ]
+          }
+        },
+        "id": "1418942200457662477",
+        "is_identity_verified": false,
+        "location": "France",
+        "most_recent_tweet_id": "2120269289056092508",
+        "name": "Rika☁️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1418942200457662477/1791201732",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117651099922419712/NMfik2rX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7646,
+          "following_count": 3822,
+          "like_count": 89661,
+          "listed_count": 9,
+          "media_count": 528,
+          "tweet_count": 11197
+        },
+        "url": "",
+        "username": "Rikka_Ela",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-21T09:28:44.000Z",
+        "description": "🌍 Your daily window into the world’s greatest cities. 🏙️ Some of the content I post isn't mine. Please DM for credit or removal.",
+        "id": "2079498556793319425",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA",
+        "most_recent_tweet_id": "2120229042804936848",
+        "name": "Urban Horizons",
+        "pinned_tweet_id": "2119707421426028598",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2079498556793319425/1790745827",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105166693752598528/cgbMmF_k_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2431,
+          "following_count": 2191,
+          "like_count": 1754,
+          "listed_count": 6,
+          "media_count": 708,
+          "tweet_count": 725
+        },
+        "url": "",
+        "username": "Urban_horizonss",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

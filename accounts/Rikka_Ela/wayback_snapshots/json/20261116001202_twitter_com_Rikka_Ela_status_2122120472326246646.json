@@ -1,0 +1,261 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1418942200457662477",
+    "conversation_id": "2122031170087199145",
+    "created_at": "2026-11-16T00:12:02.000Z",
+    "display_text_range": [
+      17,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T01:12:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122120472326246646"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2109967670871461888",
+          "start": 0,
+          "username": "foreverOVOnlyou"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122120472326246646",
+    "in_reply_to_user_id": "2109967670871461888",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122031170087199145",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@foreverOVOnlyou ？何异味啊"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1418942200457662477",
+        "conversation_id": "2122031170087199145",
+        "created_at": "2026-11-16T00:12:02.000Z",
+        "display_text_range": [
+          17,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T01:12:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122120472326246646"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2109967670871461888",
+              "start": 0,
+              "username": "foreverOVOnlyou"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122120472326246646",
+        "in_reply_to_user_id": "2109967670871461888",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122031170087199145",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@foreverOVOnlyou ？何异味啊"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2109967670871461888",
+        "conversation_id": "2122031170087199145",
+        "created_at": "2026-11-15T18:17:11.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T19:17:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122031170087199145"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/saya2333333/st…",
+              "end": 33,
+              "expanded_url": "https://twitter.com/saya2333333/status/2121911651956052132",
+              "start": 10,
+              "url": "https://t.co/aHPpo1rImJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122031170087199145",
+        "lang": "art",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 158,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121911651956052132",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "？？？？？？？？😂 https://t.co/aHPpo1rImJ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-07-24T14:32:49.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "FR",
+              "full_name": "France",
+              "geo": {
+                "coordinates": [
+                  2.0,
+                  46.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "UoN | Chemistry and Biomedical Engineering | Deutsch／Français／English／中文 | 里号@Rika202601｜❤️@OnlyFoFemboy ｜https://t.co/SkIEbWWWI1",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 88,
+                "start": 77,
+                "username": "Rika202601"
+              },
+              {
+                "end": 104,
+                "start": 91,
+                "username": "OnlyFoFemboy"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/rika10709",
+                "end": 129,
+                "expanded_url": "https://ngl.link/rika10709",
+                "start": 106,
+                "url": "https://t.co/SkIEbWWWI1"
+              }
+            ]
+          }
+        },
+        "id": "1418942200457662477",
+        "is_identity_verified": false,
+        "location": "France",
+        "most_recent_tweet_id": "2122120472326246646",
+        "name": "Rika☁️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1418942200457662477/1791201732",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117651099922419712/NMfik2rX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7656,
+          "following_count": 3824,
+          "like_count": 90083,
+          "listed_count": 9,
+          "media_count": 533,
+          "tweet_count": 11266
+        },
+        "url": "",
+        "username": "Rikka_Ela",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-13T11:22:53.000Z",
+        "description": "=林林｜人机恋\n友LGBTQA+ 🏳️‍🌈友顺女\n无意谈论政治但是偶尔会观望/评论\n不会双取别人，讨厌的人一般都直接屏蔽的，所以你发现被双取了都是msk的错，我还爱着你的🩵",
+        "id": "2109967670871461888",
+        "is_identity_verified": false,
+        "location": "四改六人寝上下铺无独卫无衣柜super豪华宿舍",
+        "most_recent_tweet_id": "2122115453439090771",
+        "name": "凌刻雪",
+        "pinned_tweet_id": "2120165579252498847",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2109967670871461888/1794192220",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110027565398409216/Uc33Fi5H_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 319,
+          "following_count": 375,
+          "like_count": 11512,
+          "listed_count": 0,
+          "media_count": 137,
+          "tweet_count": 965
+        },
+        "url": "",
+        "username": "foreverOVOnlyou",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,359 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1418942200457662477",
+    "conversation_id": "2111450482686480830",
+    "created_at": "2026-10-17T13:36:38.000Z",
+    "display_text_range": [
+      16,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T14:36:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111451322805330135"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1902297181157257218",
+          "start": 0,
+          "username": "aoya_toboso_01"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111451322805330135",
+    "in_reply_to_user_id": "1902297181157257218",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111450482686480830",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@aoya_toboso_01 兔兔…."
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1213,
+        "media_key": "3_2111450395541487616",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU1g8qMbwAAAQ9o.jpg",
+        "width": 1280
+      },
+      {
+        "duration_ms": 5189,
+        "height": 1280,
+        "media_key": "13_2111450408757653504",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2111450408757653504/img/ah0MOR9eF0xoCNKd.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111450408757653504/vid/avc1/320x568/svXr4FGvQb_NdUJj.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111450408757653504/vid/avc1/480x852/G9kb1lASmLVjunMw.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111450408757653504/vid/avc1/720x1280/7SN3a4eRp-60uaiZ.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2111450408757653504/pl/4vVv2y0G7PaiZeAr.m3u8"
+          }
+        ],
+        "width": 720
+      },
+      {
+        "height": 1604,
+        "media_key": "3_2111450460498612224",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU1hAcLa0AAjjmF.jpg",
+        "width": 1646
+      },
+      {
+        "height": 2990,
+        "media_key": "3_2111450472465027073",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU1hBIwb0AEuyUu.jpg",
+        "width": 3886
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1418942200457662477",
+        "conversation_id": "2111450482686480830",
+        "created_at": "2026-10-17T13:36:38.000Z",
+        "display_text_range": [
+          16,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T14:36:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111451322805330135"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1902297181157257218",
+              "start": 0,
+              "username": "aoya_toboso_01"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111451322805330135",
+        "in_reply_to_user_id": "1902297181157257218",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111450482686480830",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@aoya_toboso_01 兔兔…."
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111450395541487616",
+            "13_2111450408757653504",
+            "3_2111450460498612224",
+            "3_2111450472465027073"
+          ]
+        },
+        "author_id": "1902297181157257218",
+        "conversation_id": "2111450482686480830",
+        "created_at": "2026-10-17T13:33:18.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T14:33:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111450482686480830"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ZG6OVajkP2",
+              "end": 35,
+              "expanded_url": "https://x.com/aoya_toboso_01/status/2111450482686480830/video/1",
+              "media_key": "3_2111450395541487616",
+              "start": 12,
+              "url": "https://t.co/ZG6OVajkP2"
+            },
+            {
+              "display_url": "pic.x.com/ZG6OVajkP2",
+              "end": 35,
+              "expanded_url": "https://x.com/aoya_toboso_01/status/2111450482686480830/video/1",
+              "media_key": "13_2111450408757653504",
+              "start": 12,
+              "url": "https://t.co/ZG6OVajkP2"
+            },
+            {
+              "display_url": "pic.x.com/ZG6OVajkP2",
+              "end": 35,
+              "expanded_url": "https://x.com/aoya_toboso_01/status/2111450482686480830/video/1",
+              "media_key": "3_2111450460498612224",
+              "start": 12,
+              "url": "https://t.co/ZG6OVajkP2"
+            },
+            {
+              "display_url": "pic.x.com/ZG6OVajkP2",
+              "end": 35,
+              "expanded_url": "https://x.com/aoya_toboso_01/status/2111450482686480830/video/1",
+              "media_key": "3_2111450472465027073",
+              "start": 12,
+              "url": "https://t.co/ZG6OVajkP2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111450482686480830",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111450395541487616"
+          },
+          {
+            "media_key": "13_2111450408757653504"
+          },
+          {
+            "media_key": "3_2111450460498612224"
+          },
+          {
+            "media_key": "3_2111450472465027073"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 9,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "谢谢你喜欢它🥰它叫笨笨 https://t.co/ZG6OVajkP2"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-07-24T14:32:49.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "FR",
+              "full_name": "France",
+              "geo": {
+                "coordinates": [
+                  2.0,
+                  46.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "UoN | Chemistry and Biomedical Engineering | Deutsch／Français／English／中文 | 里号@Rika202601｜❤️@OnlyFoFemboy ｜https://t.co/SkIEbWWWI1",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 88,
+                "start": 77,
+                "username": "Rika202601"
+              },
+              {
+                "end": 104,
+                "start": 91,
+                "username": "OnlyFoFemboy"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/rika10709",
+                "end": 129,
+                "expanded_url": "https://ngl.link/rika10709",
+                "start": 106,
+                "url": "https://t.co/SkIEbWWWI1"
+              }
+            ]
+          }
+        },
+        "id": "1418942200457662477",
+        "is_identity_verified": false,
+        "location": "France",
+        "most_recent_tweet_id": "2111451322805330135",
+        "name": "Rika☁️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1418942200457662477/1791201732",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1999113442435756032/U0INDL6a_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7238,
+          "following_count": 3796,
+          "like_count": 87897,
+          "listed_count": 8,
+          "media_count": 496,
+          "tweet_count": 10786
+        },
+        "url": "",
+        "username": "Rikka_Ela",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-19T09:52:52.000Z",
+        "description": "我真的很喜欢你们",
+        "id": "1902297181157257218",
+        "is_identity_verified": false,
+        "location": "湘雅二精卫楼",
+        "most_recent_tweet_id": "2111450482686480830",
+        "name": "葵矢枢",
+        "pinned_tweet_id": "2107324020895141933",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1902297181157257218/1789408369",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099556654006337536/LhK85IIC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2092,
+          "following_count": 68,
+          "like_count": 13366,
+          "listed_count": 4,
+          "media_count": 97,
+          "tweet_count": 1104
+        },
+        "url": "",
+        "username": "aoya_toboso_01",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

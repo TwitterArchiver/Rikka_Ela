@@ -1,0 +1,705 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2129625285561884672"
+      ],
+      "media_source_tweet_id": [
+        "2129625298404851740"
+      ]
+    },
+    "author_id": "1418942200457662477",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "id": "1070028159964262400",
+          "name": "Video games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A video game like Overwatch",
+          "id": "71",
+          "name": "Video Game"
+        },
+        "entity": {
+          "id": "1135979287733948416",
+          "name": "Elden Ring"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Gaming",
+          "id": "847527650667094017",
+          "name": "Gaming"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1070028159964262400",
+          "name": "Video games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1135979287733948416",
+          "name": "Elden Ring"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1197907410582532096",
+          "name": "Roleplaying games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1491898668479250438",
+          "name": "Fantasy games"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1541880308336713728",
+          "name": "Action games"
+        }
+      }
+    ],
+    "conversation_id": "2129649701700194489",
+    "created_at": "2026-12-06T18:50:30.000Z",
+    "display_text_range": [
+      0,
+      79
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T19:50:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129649701700194489"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1669112991634059266",
+          "start": 3,
+          "username": "DollGhostie"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/WyvhurUTI1",
+          "end": 79,
+          "expanded_url": "https://x.com/DollGhostie/status/2129625298404851740/photo/1",
+          "media_key": "3_2129625285561884672",
+          "start": 56,
+          "url": "https://t.co/WyvhurUTI1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129649701700194489",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2129625285561884672"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 29
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129625298404851740",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @DollGhostie: A world I’ll always miss \nELDEN RING 🖤 https://t.co/WyvhurUTI1"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2129625285561884672",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY3y6fqbIAADb5j.jpg",
+        "width": 1537
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2129625285540859904",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY3y6flaUAAa5dY.jpg",
+        "width": 1537
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2129625286128119809",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY3y6hxbMAEnK5v.jpg",
+        "width": 1537
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2129625285578706944",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY3y6fub0AADXPD.jpg",
+        "width": 1537
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2129625285566103554",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY3y6frbgAI1bvx.jpg",
+        "width": 1537
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129625285561884672"
+          ],
+          "media_source_tweet_id": [
+            "2129625298404851740"
+          ]
+        },
+        "author_id": "1418942200457662477",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1135979287733948416",
+              "name": "Elden Ring"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1135979287733948416",
+              "name": "Elden Ring"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1197907410582532096",
+              "name": "Roleplaying games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491898668479250438",
+              "name": "Fantasy games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1541880308336713728",
+              "name": "Action games"
+            }
+          }
+        ],
+        "conversation_id": "2129649701700194489",
+        "created_at": "2026-12-06T18:50:30.000Z",
+        "display_text_range": [
+          0,
+          79
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T19:50:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129649701700194489"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1669112991634059266",
+              "start": 3,
+              "username": "DollGhostie"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/WyvhurUTI1",
+              "end": 79,
+              "expanded_url": "https://x.com/DollGhostie/status/2129625298404851740/photo/1",
+              "media_key": "3_2129625285561884672",
+              "start": 56,
+              "url": "https://t.co/WyvhurUTI1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129649701700194489",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2129625285561884672"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 29
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129625298404851740",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @DollGhostie: A world I’ll always miss \nELDEN RING 🖤 https://t.co/WyvhurUTI1"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129625285561884672",
+            "3_2129625285540859904",
+            "3_2129625286128119809",
+            "3_2129625285578706944",
+            "3_2129625285566103554"
+          ]
+        },
+        "author_id": "1669112991634059266",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1135979287733948416",
+              "name": "Elden Ring"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1135979287733948416",
+              "name": "Elden Ring"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1197907410582532096",
+              "name": "Roleplaying games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491898668479250438",
+              "name": "Fantasy games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1541880308336713728",
+              "name": "Action games"
+            }
+          }
+        ],
+        "conversation_id": "2129625298404851740",
+        "created_at": "2026-12-06T17:13:32.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T18:13:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129625298404851740"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/WyvhurUTI1",
+              "end": 62,
+              "expanded_url": "https://x.com/DollGhostie/status/2129625298404851740/photo/1",
+              "media_key": "3_2129625285561884672",
+              "start": 39,
+              "url": "https://t.co/WyvhurUTI1"
+            },
+            {
+              "display_url": "pic.x.com/WyvhurUTI1",
+              "end": 62,
+              "expanded_url": "https://x.com/DollGhostie/status/2129625298404851740/photo/2",
+              "media_key": "3_2129625285540859904",
+              "start": 39,
+              "url": "https://t.co/WyvhurUTI1"
+            },
+            {
+              "display_url": "pic.x.com/WyvhurUTI1",
+              "end": 62,
+              "expanded_url": "https://x.com/DollGhostie/status/2129625298404851740/photo/3",
+              "media_key": "3_2129625286128119809",
+              "start": 39,
+              "url": "https://t.co/WyvhurUTI1"
+            },
+            {
+              "display_url": "pic.x.com/WyvhurUTI1",
+              "end": 62,
+              "expanded_url": "https://x.com/DollGhostie/status/2129625298404851740/photo/4",
+              "media_key": "3_2129625285578706944",
+              "start": 39,
+              "url": "https://t.co/WyvhurUTI1"
+            },
+            {
+              "display_url": "pic.x.com/WyvhurUTI1",
+              "end": 62,
+              "expanded_url": "https://x.com/DollGhostie/status/2129625298404851740/photo/5",
+              "media_key": "3_2129625285566103554",
+              "start": 39,
+              "url": "https://t.co/WyvhurUTI1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129625298404851740",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2129625285561884672"
+          },
+          {
+            "media_key": "3_2129625285540859904"
+          },
+          {
+            "media_key": "3_2129625286128119809"
+          },
+          {
+            "media_key": "3_2129625285578706944"
+          },
+          {
+            "media_key": "3_2129625285566103554"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 18,
+          "impression_count": 3822,
+          "like_count": 268,
+          "quote_count": 2,
+          "reply_count": 4,
+          "retweet_count": 29
+        },
+        "reply_settings": "everyone",
+        "text": "A world I’ll always miss \nELDEN RING 🖤 https://t.co/WyvhurUTI1"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-07-24T14:32:49.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "FR",
+              "full_name": "France",
+              "geo": {
+                "coordinates": [
+                  2.0,
+                  46.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "UoN | Chemistry and Biomedical Engineering | Deutsch／Français／English／中文 | 里号@Rika202601｜❤️@OnlyFoFemboy ｜https://t.co/SkIEbWWWI1",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 88,
+                "start": 77,
+                "username": "Rika202601"
+              },
+              {
+                "end": 104,
+                "start": 91,
+                "username": "OnlyFoFemboy"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/rika10709",
+                "end": 129,
+                "expanded_url": "https://ngl.link/rika10709",
+                "start": 106,
+                "url": "https://t.co/SkIEbWWWI1"
+              }
+            ]
+          }
+        },
+        "id": "1418942200457662477",
+        "is_identity_verified": false,
+        "location": "France",
+        "most_recent_tweet_id": "2129649701700194489",
+        "name": "Rika☁️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1418942200457662477/1791201732",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117651099922419712/NMfik2rX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7746,
+          "following_count": 3847,
+          "like_count": 91126,
+          "listed_count": 9,
+          "media_count": 555,
+          "tweet_count": 11574
+        },
+        "url": "",
+        "username": "Rikka_Ela",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-06-14T22:42:27.000Z",
+        "description": "𝐶ℎ𝑜𝑖𝑐𝑒𝑠 ℎ𝑎𝑣𝑒 𝑐𝑜𝑛𝑠𝑒𝑞𝑢𝑒𝑛𝑐𝑒𝑠 🖤",
+        "id": "1669112991634059266",
+        "is_identity_verified": false,
+        "location": "yharnam",
+        "most_recent_tweet_id": "2129631122988703986",
+        "name": "𝑀𝐴",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1669112991634059266/1795165962",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127750710293139456/M7aItIKQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4608,
+          "following_count": 197,
+          "like_count": 105874,
+          "listed_count": 6,
+          "media_count": 2124,
+          "tweet_count": 22538
+        },
+        "url": "",
+        "username": "DollGhostie",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,456 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2133588010679816192"
+      ],
+      "media_source_tweet_id": [
+        "2133596834832814374"
+      ]
+    },
+    "author_id": "1418942200457662477",
+    "conversation_id": "2133826803600932914",
+    "created_at": "2026-12-18T07:28:49.000Z",
+    "display_text_range": [
+      0,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-18T08:28:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133826803600932914"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2113695510859218944",
+          "start": 3,
+          "username": "pcjusthere"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/hUnQYDYmjm",
+          "end": 46,
+          "expanded_url": "https://x.com/pcjusthere/status/2133596834832814374/photo/1",
+          "media_key": "3_2133588010679816192",
+          "start": 23,
+          "url": "https://t.co/hUnQYDYmjm"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133826803600932914",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2133588010679816192"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 17
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133596834832814374",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @pcjusthere: winter https://t.co/hUnQYDYmjm"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3104,
+        "media_key": "3_2133588010679816192",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZwG_dGaUAA_iTd.jpg",
+        "width": 1552
+      },
+      {
+        "height": 3104,
+        "media_key": "3_2133588024936321024",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZwHASNbUAAvPwg.jpg",
+        "width": 1552
+      },
+      {
+        "height": 3104,
+        "media_key": "3_2133588035522777088",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZwHA5pb0AAmnTt.jpg",
+        "width": 1552
+      },
+      {
+        "height": 3104,
+        "media_key": "3_2133588046813839360",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZwHBjtbwAAWeaL.jpg",
+        "width": 1552
+      },
+      {
+        "height": 3104,
+        "media_key": "3_2133588059782529025",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZwHCUBaQAENHM3.jpg",
+        "width": 1552
+      },
+      {
+        "height": 3104,
+        "media_key": "3_2133588071988043776",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZwHDBfboAAOOMx.jpg",
+        "width": 1552
+      },
+      {
+        "height": 3104,
+        "media_key": "3_2133588088161177600",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZwHD9vaEAAvQaU.jpg",
+        "width": 1552
+      },
+      {
+        "height": 3104,
+        "media_key": "3_2133588099171229697",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZwHEmwaIAEnG6c.jpg",
+        "width": 1552
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2133588010679816192"
+          ],
+          "media_source_tweet_id": [
+            "2133596834832814374"
+          ]
+        },
+        "author_id": "1418942200457662477",
+        "conversation_id": "2133826803600932914",
+        "created_at": "2026-12-18T07:28:49.000Z",
+        "display_text_range": [
+          0,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T08:28:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133826803600932914"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2113695510859218944",
+              "start": 3,
+              "username": "pcjusthere"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/hUnQYDYmjm",
+              "end": 46,
+              "expanded_url": "https://x.com/pcjusthere/status/2133596834832814374/photo/1",
+              "media_key": "3_2133588010679816192",
+              "start": 23,
+              "url": "https://t.co/hUnQYDYmjm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133826803600932914",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2133588010679816192"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 17
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133596834832814374",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @pcjusthere: winter https://t.co/hUnQYDYmjm"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2133588010679816192",
+            "3_2133588024936321024",
+            "3_2133588035522777088",
+            "3_2133588046813839360",
+            "3_2133588059782529025",
+            "3_2133588071988043776",
+            "3_2133588088161177600",
+            "3_2133588099171229697"
+          ]
+        },
+        "author_id": "2113695510859218944",
+        "conversation_id": "2133596834832814374",
+        "created_at": "2026-12-17T16:15:00.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T17:15:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133596834832814374"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/hUnQYDYmjm",
+              "end": 30,
+              "expanded_url": "https://x.com/pcjusthere/status/2133596834832814374/photo/1",
+              "media_key": "3_2133588010679816192",
+              "start": 7,
+              "url": "https://t.co/hUnQYDYmjm"
+            },
+            {
+              "display_url": "pic.x.com/hUnQYDYmjm",
+              "end": 30,
+              "expanded_url": "https://x.com/pcjusthere/status/2133596834832814374/photo/2",
+              "media_key": "3_2133588024936321024",
+              "start": 7,
+              "url": "https://t.co/hUnQYDYmjm"
+            },
+            {
+              "display_url": "pic.x.com/hUnQYDYmjm",
+              "end": 30,
+              "expanded_url": "https://x.com/pcjusthere/status/2133596834832814374/photo/3",
+              "media_key": "3_2133588035522777088",
+              "start": 7,
+              "url": "https://t.co/hUnQYDYmjm"
+            },
+            {
+              "display_url": "pic.x.com/hUnQYDYmjm",
+              "end": 30,
+              "expanded_url": "https://x.com/pcjusthere/status/2133596834832814374/photo/4",
+              "media_key": "3_2133588046813839360",
+              "start": 7,
+              "url": "https://t.co/hUnQYDYmjm"
+            },
+            {
+              "display_url": "pic.x.com/hUnQYDYmjm",
+              "end": 30,
+              "expanded_url": "https://x.com/pcjusthere/status/2133596834832814374/photo/5",
+              "media_key": "3_2133588059782529025",
+              "start": 7,
+              "url": "https://t.co/hUnQYDYmjm"
+            },
+            {
+              "display_url": "pic.x.com/hUnQYDYmjm",
+              "end": 30,
+              "expanded_url": "https://x.com/pcjusthere/status/2133596834832814374/photo/6",
+              "media_key": "3_2133588071988043776",
+              "start": 7,
+              "url": "https://t.co/hUnQYDYmjm"
+            },
+            {
+              "display_url": "pic.x.com/hUnQYDYmjm",
+              "end": 30,
+              "expanded_url": "https://x.com/pcjusthere/status/2133596834832814374/photo/7",
+              "media_key": "3_2133588088161177600",
+              "start": 7,
+              "url": "https://t.co/hUnQYDYmjm"
+            },
+            {
+              "display_url": "pic.x.com/hUnQYDYmjm",
+              "end": 30,
+              "expanded_url": "https://x.com/pcjusthere/status/2133596834832814374/photo/8",
+              "media_key": "3_2133588099171229697",
+              "start": 7,
+              "url": "https://t.co/hUnQYDYmjm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133596834832814374",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2133588010679816192"
+          },
+          {
+            "media_key": "3_2133588024936321024"
+          },
+          {
+            "media_key": "3_2133588035522777088"
+          },
+          {
+            "media_key": "3_2133588046813839360"
+          },
+          {
+            "media_key": "3_2133588059782529025"
+          },
+          {
+            "media_key": "3_2133588071988043776"
+          },
+          {
+            "media_key": "3_2133588088161177600"
+          },
+          {
+            "media_key": "3_2133588099171229697"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 69,
+          "impression_count": 3173,
+          "like_count": 239,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 17
+        },
+        "reply_settings": "everyone",
+        "text": "winter https://t.co/hUnQYDYmjm"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-07-24T14:32:49.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "FR",
+              "full_name": "France",
+              "geo": {
+                "coordinates": [
+                  2.0,
+                  46.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "UoN | Chemistry and Biomedical Engineering | Deutsch／Français／English／中文 | 里号@Rika202601｜❤️@OnlyFoFemboy ｜https://t.co/SkIEbWWWI1",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 88,
+                "start": 77,
+                "username": "Rika202601"
+              },
+              {
+                "end": 104,
+                "start": 91,
+                "username": "OnlyFoFemboy"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/rika10709",
+                "end": 129,
+                "expanded_url": "https://ngl.link/rika10709",
+                "start": 106,
+                "url": "https://t.co/SkIEbWWWI1"
+              }
+            ]
+          }
+        },
+        "id": "1418942200457662477",
+        "is_identity_verified": false,
+        "location": "France",
+        "most_recent_tweet_id": "2133826803600932914",
+        "name": "Rika☁️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1418942200457662477/1791201732",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117651099922419712/NMfik2rX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7761,
+          "following_count": 3861,
+          "like_count": 92073,
+          "listed_count": 9,
+          "media_count": 563,
+          "tweet_count": 11762
+        },
+        "url": "",
+        "username": "Rikka_Ela",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-23T18:17:42.000Z",
+        "description": "Midjourney｜AI Creator\nWelcome to my visual laboratory.",
+        "id": "2113695510859218944",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2133823326388666876",
+        "name": "Mr. P",
+        "pinned_tweet_id": "2131413222507044959",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2113695510859218944/1793154283",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124484700911861760/N8V7nFYi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5163,
+          "following_count": 1934,
+          "like_count": 20276,
+          "listed_count": 27,
+          "media_count": 429,
+          "tweet_count": 7284
+        },
+        "url": "",
+        "username": "pcjusthere",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

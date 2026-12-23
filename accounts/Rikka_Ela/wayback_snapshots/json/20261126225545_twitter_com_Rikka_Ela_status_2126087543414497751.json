@@ -1,0 +1,335 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1418942200457662477",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974596752842752",
+          "name": "Services"
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "1412579054855671809",
+          "name": "Google Innovation"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Science",
+          "id": "854692455005921281",
+          "name": "Science"
+        }
+      }
+    ],
+    "conversation_id": "2126087543414497751",
+    "created_at": "2026-11-26T22:55:45.000Z",
+    "display_text_range": [
+      0,
+      176
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T23:55:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126087543414497751"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/rikka_ela/stat…",
+          "end": 200,
+          "expanded_url": "https://twitter.com/rikka_ela/status/2048488769985052956",
+          "start": 177,
+          "url": "https://t.co/0O7QNVzZD0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126087543414497751",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2048488769985052956",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "🤯收回原po，仅仅过了半年，目前GPT 6.2 Astra和Claude Fable 5.2已经能够完全准确无误的读出复杂有机超分子金属配合物的FTIR/UV/XAS/EPR等所有主流光谱仪输出并分析得出精确化学/生物结构，且能够独立完成Research Paper的撰写\n：文献写作上Fable 5.2个人体感真的强于目前其他所有LLM，我没开玩笑😱 https://t.co/0O7QNVzZD0"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 342,
+        "media_key": "3_2048488763744292864",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HG2xrWFbkAAosRW.jpg",
+        "width": 582
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1418942200457662477",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1412579054855671809",
+              "name": "Google Innovation"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Science",
+              "id": "854692455005921281",
+              "name": "Science"
+            }
+          }
+        ],
+        "conversation_id": "2126087543414497751",
+        "created_at": "2026-11-26T22:55:45.000Z",
+        "display_text_range": [
+          0,
+          176
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T23:55:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126087543414497751"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/rikka_ela/stat…",
+              "end": 200,
+              "expanded_url": "https://twitter.com/rikka_ela/status/2048488769985052956",
+              "start": 177,
+              "url": "https://t.co/0O7QNVzZD0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126087543414497751",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2048488769985052956",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "🤯收回原po，仅仅过了半年，目前GPT 6.2 Astra和Claude Fable 5.2已经能够完全准确无误的读出复杂有机超分子金属配合物的FTIR/UV/XAS/EPR等所有主流光谱仪输出并分析得出精确化学/生物结构，且能够独立完成Research Paper的撰写\n：文献写作上Fable 5.2个人体感真的强于目前其他所有LLM，我没开玩笑😱 https://t.co/0O7QNVzZD0"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2048488763744292864"
+          ]
+        },
+        "author_id": "1418942200457662477",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Science",
+              "id": "854692455005921281",
+              "name": "Science"
+            }
+          }
+        ],
+        "conversation_id": "2048488769985052956",
+        "created_at": "2026-04-26T19:45:56.000Z",
+        "display_text_range": [
+          0,
+          144
+        ],
+        "edit_controls": {
+          "editable_until": "2026-04-26T20:45:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2048488769985052956"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/LcHtZMPbK7",
+              "end": 168,
+              "expanded_url": "https://x.com/Rikka_Ela/status/2048488769985052956/photo/1",
+              "media_key": "3_2048488763744292864",
+              "start": 145,
+              "url": "https://t.co/LcHtZMPbK7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2048488769985052956",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2048488763744292864"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 40,
+          "impression_count": 29277,
+          "like_count": 295,
+          "quote_count": 5,
+          "reply_count": 45,
+          "retweet_count": 16
+        },
+        "reply_settings": "everyone",
+        "text": "暴露：目前市面上所有的AI在化学/生物方面的语料库几乎都是一坨大的，很多时候都是一本正经的胡说八道。我平常用的Deepseek, GPT和Gemini，在高等有机/群论与光谱，遗传基因学/细胞免疫学上这三玩意简直是谁拉这了.jpg，老是左右脑互搏，还经常拿十几年前就已经淘汰的理论拿来解释 https://t.co/LcHtZMPbK7"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-07-24T14:32:49.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "FR",
+              "full_name": "France",
+              "geo": {
+                "coordinates": [
+                  2.0,
+                  46.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "UoN | Chemistry and Biomedical Engineering | Deutsch／Français／English／中文 | 里号@Rika202601｜❤️@OnlyFoFemboy ｜https://t.co/SkIEbWWWI1",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 88,
+                "start": 77,
+                "username": "Rika202601"
+              },
+              {
+                "end": 104,
+                "start": 91,
+                "username": "OnlyFoFemboy"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/rika10709",
+                "end": 129,
+                "expanded_url": "https://ngl.link/rika10709",
+                "start": 106,
+                "url": "https://t.co/SkIEbWWWI1"
+              }
+            ]
+          }
+        },
+        "id": "1418942200457662477",
+        "is_identity_verified": false,
+        "location": "France",
+        "most_recent_tweet_id": "2126087543414497751",
+        "name": "Rika☁️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1418942200457662477/1791201732",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117651099922419712/NMfik2rX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7675,
+          "following_count": 3836,
+          "like_count": 91071,
+          "listed_count": 9,
+          "media_count": 545,
+          "tweet_count": 11447
+        },
+        "url": "",
+        "username": "Rikka_Ela",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

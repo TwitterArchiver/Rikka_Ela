@@ -1,0 +1,317 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2133200871660154881"
+      ],
+      "media_source_tweet_id": [
+        "2133396775075557702"
+      ]
+    },
+    "author_id": "1418942200457662477",
+    "conversation_id": "2133484933855482209",
+    "created_at": "2026-12-17T08:50:21.000Z",
+    "display_text_range": [
+      0,
+      48
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-17T09:50:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133484933855482209"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1781064626907811882",
+          "start": 3,
+          "username": "cyan_eggplant"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/okwWtcf8vm",
+          "end": 48,
+          "expanded_url": "https://x.com/cyan_eggplant/status/2133396775075557702/photo/1",
+          "media_key": "3_2133200871660154881",
+          "start": 25,
+          "url": "https://t.co/okwWtcf8vm"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133484933855482209",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2133200871660154881"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 44
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133396775075557702",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @cyan_eggplant: 飛行機の日 https://t.co/okwWtcf8vm"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1200,
+        "media_key": "3_2133200871660154881",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZqm4_3bcAE0z1h.jpg",
+        "width": 904
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2133200871660154881"
+          ],
+          "media_source_tweet_id": [
+            "2133396775075557702"
+          ]
+        },
+        "author_id": "1418942200457662477",
+        "conversation_id": "2133484933855482209",
+        "created_at": "2026-12-17T08:50:21.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T09:50:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133484933855482209"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1781064626907811882",
+              "start": 3,
+              "username": "cyan_eggplant"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/okwWtcf8vm",
+              "end": 48,
+              "expanded_url": "https://x.com/cyan_eggplant/status/2133396775075557702/photo/1",
+              "media_key": "3_2133200871660154881",
+              "start": 25,
+              "url": "https://t.co/okwWtcf8vm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133484933855482209",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2133200871660154881"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 44
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133396775075557702",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @cyan_eggplant: 飛行機の日 https://t.co/okwWtcf8vm"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2133200871660154881"
+          ]
+        },
+        "author_id": "1781064626907811882",
+        "conversation_id": "2133396775075557702",
+        "created_at": "2026-12-17T03:00:02.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T04:00:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133396775075557702"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/okwWtcf8vm",
+              "end": 29,
+              "expanded_url": "https://x.com/cyan_eggplant/status/2133396775075557702/photo/1",
+              "media_key": "3_2133200871660154881",
+              "start": 6,
+              "url": "https://t.co/okwWtcf8vm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133396775075557702",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2133200871660154881"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 96,
+          "impression_count": 7432,
+          "like_count": 955,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 44
+        },
+        "reply_settings": "everyone",
+        "text": "飛行機の日 https://t.co/okwWtcf8vm"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-07-24T14:32:49.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "FR",
+              "full_name": "France",
+              "geo": {
+                "coordinates": [
+                  2.0,
+                  46.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "UoN | Chemistry and Biomedical Engineering | Deutsch／Français／English／中文 | 里号@Rika202601｜❤️@OnlyFoFemboy ｜https://t.co/SkIEbWWWI1",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 88,
+                "start": 77,
+                "username": "Rika202601"
+              },
+              {
+                "end": 104,
+                "start": 91,
+                "username": "OnlyFoFemboy"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/rika10709",
+                "end": 129,
+                "expanded_url": "https://ngl.link/rika10709",
+                "start": 106,
+                "url": "https://t.co/SkIEbWWWI1"
+              }
+            ]
+          }
+        },
+        "id": "1418942200457662477",
+        "is_identity_verified": false,
+        "location": "France",
+        "most_recent_tweet_id": "2133484933855482209",
+        "name": "Rika☁️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1418942200457662477/1791201732",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117651099922419712/NMfik2rX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7761,
+          "following_count": 3857,
+          "like_count": 91960,
+          "listed_count": 9,
+          "media_count": 563,
+          "tweet_count": 11751
+        },
+        "url": "",
+        "username": "Rikka_Ela",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-04-18T20:58:20.000Z",
+        "description": "不定期AIイラスト🌸 ／ Cute AI girls & whimisical vibes ／ アリ赤(Alice and Red Riding Hood)発祥の地 ／ No artist, just vibes✨ ／ 可愛的AI少女與奇想天開的氛圍 ♡／ ハイライトも見てね",
+        "id": "1781064626907811882",
+        "is_identity_verified": false,
+        "location": "ネイティブ関西人。投稿開始日：6/19/2024～",
+        "most_recent_tweet_id": "2133396775075557702",
+        "name": "村崎",
+        "pinned_tweet_id": "1838707484543828179",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1781064626907811882/1770518515",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1799326184700039168/skGk1Liu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14330,
+          "following_count": 121,
+          "like_count": 15931,
+          "listed_count": 121,
+          "media_count": 2943,
+          "tweet_count": 8498
+        },
+        "url": "",
+        "username": "cyan_eggplant",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

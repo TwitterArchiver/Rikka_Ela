@@ -1,0 +1,376 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1418942200457662477",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Science",
+          "id": "854692455005921281",
+          "name": "Science"
+        }
+      }
+    ],
+    "conversation_id": "2132337941351694836",
+    "created_at": "2026-12-14T04:52:36.000Z",
+    "display_text_range": [
+      0,
+      148
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-14T05:52:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2132337941351694836"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/asilena123/sta…",
+          "end": 172,
+          "expanded_url": "https://twitter.com/asilena123/status/2131301527117770993",
+          "start": 149,
+          "url": "https://t.co/Awq36G4YdX"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132337941351694836",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131301527117770993",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "没毛，实际上生化医药领域在AI时代也没有像数学/CS那样爆发式发展本质上还是因为有各种限制，化学有green/sustainablility，生医有伦理/法律限制，拿BME来说，如果十年前人类能够放开克隆/人体实验/基因编辑的伦理和法律，人类在组织工程，基因治疗上的成就相比现在会有指数级的飞跃） https://t.co/Awq36G4YdX"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1418942200457662477",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Science",
+              "id": "854692455005921281",
+              "name": "Science"
+            }
+          }
+        ],
+        "conversation_id": "2132337941351694836",
+        "created_at": "2026-12-14T04:52:36.000Z",
+        "display_text_range": [
+          0,
+          148
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T05:52:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132337941351694836"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/asilena123/sta…",
+              "end": 172,
+              "expanded_url": "https://twitter.com/asilena123/status/2131301527117770993",
+              "start": 149,
+              "url": "https://t.co/Awq36G4YdX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132337941351694836",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131301527117770993",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "没毛，实际上生化医药领域在AI时代也没有像数学/CS那样爆发式发展本质上还是因为有各种限制，化学有green/sustainablility，生医有伦理/法律限制，拿BME来说，如果十年前人类能够放开克隆/人体实验/基因编辑的伦理和法律，人类在组织工程，基因治疗上的成就相比现在会有指数级的飞跃） https://t.co/Awq36G4YdX"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1653207153044520960",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Biology",
+              "id": "847896837532995585",
+              "name": "Biology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Biotech and biomedical",
+              "id": "847529984717537280",
+              "name": "Biotech and biomedical"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Biology",
+              "id": "847896837532995585",
+              "name": "Biology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Biotech and biomedical",
+              "id": "847529984717537280",
+              "name": "Biotech and biomedical"
+            }
+          }
+        ],
+        "conversation_id": "2131301527117770993",
+        "created_at": "2026-12-11T08:14:16.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T09:14:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131301527117770993"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/JamesZhu1102/s…",
+              "end": 164,
+              "expanded_url": "https://twitter.com/JamesZhu1102/status/2130989169132662846",
+              "start": 141,
+              "url": "https://t.co/Vfq9z0SdOJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131301527117770993",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 14,
+          "impression_count": 2974,
+          "like_count": 62,
+          "quote_count": 2,
+          "reply_count": 4,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130989169132662846",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我觉得湿实验，或者说生化实验，瓶颈更多不在技术，而在于实验室权限，药品权限，实验本身的权限，动物权限，仪器权限，内部独门秘方，相关审批流程，责任人，审批范围。这一切，加上其他学科也有的山头林立，生化固有的不确定性，还有惩罚负结果，不约而同的共同造假，转码筛选机制，导致今天这个样子 https://t.co/Vfq9z0SdOJ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-07-24T14:32:49.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "FR",
+              "full_name": "France",
+              "geo": {
+                "coordinates": [
+                  2.0,
+                  46.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "UoN | Chemistry and Biomedical Engineering | Deutsch／Français／English／中文 | 里号@Rika202601｜❤️@OnlyFoFemboy ｜https://t.co/SkIEbWWWI1",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 88,
+                "start": 77,
+                "username": "Rika202601"
+              },
+              {
+                "end": 104,
+                "start": 91,
+                "username": "OnlyFoFemboy"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/rika10709",
+                "end": 129,
+                "expanded_url": "https://ngl.link/rika10709",
+                "start": 106,
+                "url": "https://t.co/SkIEbWWWI1"
+              }
+            ]
+          }
+        },
+        "id": "1418942200457662477",
+        "is_identity_verified": false,
+        "location": "France",
+        "most_recent_tweet_id": "2132337941351694836",
+        "name": "Rika☁️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1418942200457662477/1791201732",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117651099922419712/NMfik2rX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7744,
+          "following_count": 3849,
+          "like_count": 91657,
+          "listed_count": 9,
+          "media_count": 562,
+          "tweet_count": 11690
+        },
+        "url": "",
+        "username": "Rikka_Ela",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-05-02T01:18:09.000Z",
+        "description": "加班中|嵌入式学习中|长三角|温州|爱好coding|我希望停止身份政治意识形态扩散|拒绝所有政治正确|BESS算法",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "nicoletteblog.vercel.app",
+                "end": 23,
+                "expanded_url": "https://nicoletteblog.vercel.app/",
+                "start": 0,
+                "url": "https://t.co/VeBAi2eu4k"
+              }
+            ]
+          }
+        },
+        "id": "1653207153044520960",
+        "is_identity_verified": false,
+        "location": "暗淡蓝点",
+        "most_recent_tweet_id": "2132319055118000528",
+        "name": "Nicolette86132-eacc",
+        "pinned_tweet_id": "1904980730620592600",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1653207153044520960/1743011579",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1788453636206723072/RXoB8MTj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 750,
+          "following_count": 1714,
+          "like_count": 67141,
+          "listed_count": 0,
+          "media_count": 274,
+          "tweet_count": 6009
+        },
+        "url": "https://t.co/VeBAi2eu4k",
+        "username": "AsilenA123",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

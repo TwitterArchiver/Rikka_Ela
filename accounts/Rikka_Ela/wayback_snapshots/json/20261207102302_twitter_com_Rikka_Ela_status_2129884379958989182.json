@@ -1,0 +1,366 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1418942200457662477",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "1129090662622588930",
+          "name": "Psychology"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1129090662622588930",
+          "name": "Psychology"
+        }
+      },
+      {
+        "domain": {
+          "description": "for all fields of study, e.g., futurology, microbiology ",
+          "id": "164",
+          "name": "Fields of study"
+        },
+        "entity": {
+          "id": "1129090662622588930",
+          "name": "Psychology"
+        }
+      }
+    ],
+    "conversation_id": "2129884379958989182",
+    "created_at": "2026-12-07T10:23:02.000Z",
+    "display_text_range": [
+      0,
+      137
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T11:23:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2129884379958989182"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/wanda12300/sta…",
+          "end": 161,
+          "expanded_url": "https://twitter.com/wanda12300/status/2129713487433941162",
+          "start": 138,
+          "url": "https://t.co/VyOtGU0pSZ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129884379958989182",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129713487433941162",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "因为他们有研究性少数的科研团队（偏心理学方向），两年前我去的时候他们还只是拟了个草稿，我是他们线下遇到的第一位跨女，后来我和他们的领头人徐导会诊了四五次，科普了大小证以及各种和跨儿相关的医学知识后直接给我开了大证🙏\n如果团队项目正常进展的话他们现在应该已经有一定的文章产出了 https://t.co/VyOtGU0pSZ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2129713421361045504",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY5DErGbYAA6g_l.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1418942200457662477",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "1129090662622588930",
+              "name": "Psychology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1129090662622588930",
+              "name": "Psychology"
+            }
+          },
+          {
+            "domain": {
+              "description": "for all fields of study, e.g., futurology, microbiology ",
+              "id": "164",
+              "name": "Fields of study"
+            },
+            "entity": {
+              "id": "1129090662622588930",
+              "name": "Psychology"
+            }
+          }
+        ],
+        "conversation_id": "2129884379958989182",
+        "created_at": "2026-12-07T10:23:02.000Z",
+        "display_text_range": [
+          0,
+          137
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T11:23:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129884379958989182"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/wanda12300/sta…",
+              "end": 161,
+              "expanded_url": "https://twitter.com/wanda12300/status/2129713487433941162",
+              "start": 138,
+              "url": "https://t.co/VyOtGU0pSZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129884379958989182",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129713487433941162",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "因为他们有研究性少数的科研团队（偏心理学方向），两年前我去的时候他们还只是拟了个草稿，我是他们线下遇到的第一位跨女，后来我和他们的领头人徐导会诊了四五次，科普了大小证以及各种和跨儿相关的医学知识后直接给我开了大证🙏\n如果团队项目正常进展的话他们现在应该已经有一定的文章产出了 https://t.co/VyOtGU0pSZ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129713421361045504"
+          ]
+        },
+        "author_id": "1991306862038544384",
+        "conversation_id": "2129713487433941162",
+        "created_at": "2026-12-06T23:03:58.000Z",
+        "display_text_range": [
+          0,
+          124
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T00:03:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129713487433941162"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/2S1Q6QYCQV",
+              "end": 148,
+              "expanded_url": "https://x.com/Wanda12300/status/2129713487433941162/photo/1",
+              "media_key": "3_2129713421361045504",
+              "start": 125,
+              "url": "https://t.co/2S1Q6QYCQV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129713487433941162",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129713421361045504"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 53,
+          "impression_count": 8782,
+          "like_count": 211,
+          "quote_count": 2,
+          "reply_count": 30,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "速通大证！\n快来康宁医院挂龚坚的号，我2点的号，两点十分就拿到大证了，前后只花了挂号费（甚至挂号费还的走医保）\n龚坚脾气不太好，说话有点凶，但是很干脆，就问了我三个问题：是不是想变成女孩子，什么时候开始想的，正在吃什么药了，回答完之后他就给我开证啦 https://t.co/2S1Q6QYCQV"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-07-24T14:32:49.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "FR",
+              "full_name": "France",
+              "geo": {
+                "coordinates": [
+                  2.0,
+                  46.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "UoN | Chemistry and Biomedical Engineering | Deutsch／Français／English／中文 | 里号@Rika202601｜❤️@OnlyFoFemboy ｜https://t.co/SkIEbWWWI1",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 88,
+                "start": 77,
+                "username": "Rika202601"
+              },
+              {
+                "end": 104,
+                "start": 91,
+                "username": "OnlyFoFemboy"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/rika10709",
+                "end": 129,
+                "expanded_url": "https://ngl.link/rika10709",
+                "start": 106,
+                "url": "https://t.co/SkIEbWWWI1"
+              }
+            ]
+          }
+        },
+        "id": "1418942200457662477",
+        "is_identity_verified": false,
+        "location": "France",
+        "most_recent_tweet_id": "2129884379958989182",
+        "name": "Rika☁️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1418942200457662477/1791201732",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117651099922419712/NMfik2rX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7747,
+          "following_count": 3848,
+          "like_count": 91176,
+          "listed_count": 9,
+          "media_count": 555,
+          "tweet_count": 11587
+        },
+        "url": "",
+        "username": "Rikka_Ela",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-20T00:45:48.000Z",
+        "description": "185+超大只天残党/家长党MtF，尝试RLE并攒钱SRS中，约28~29年手术；似乎是泛性恋？愿望是出门能被当成女孩子喵~\n小号:@wanda123001\n出厂:2006 HRT:2026.4.1\n喜欢涩涩但不会发R18，把推当朋友圈发，欢迎同类互fo喵~私信可能来不及回复，负能量有点多，如果被咱影响到了深感抱歉喵~",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 78,
+                "start": 66,
+                "username": "wanda123001"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+5DAPuJtdsQwwM…",
+                "end": 23,
+                "expanded_url": "https://t.me/+5DAPuJtdsQwwMmI1",
+                "start": 0,
+                "url": "https://t.co/j1biSxESD5"
+              }
+            ]
+          }
+        },
+        "id": "1991306862038544384",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129813230545666421",
+        "name": "🍥柔情猫娘QAQ🍥",
+        "pinned_tweet_id": "2102647372023046288",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1991306862038544384/1779329289",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098796457037864970/gkjAh4z9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2501,
+          "following_count": 2633,
+          "like_count": 3505,
+          "listed_count": 6,
+          "media_count": 94,
+          "tweet_count": 1526
+        },
+        "url": "https://t.co/j1biSxESD5",
+        "username": "Wanda12300",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

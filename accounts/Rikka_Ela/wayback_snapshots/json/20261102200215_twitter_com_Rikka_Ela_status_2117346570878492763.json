@@ -1,0 +1,419 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1418942200457662477",
+    "conversation_id": "2117047493355823240",
+    "created_at": "2026-11-02T20:02:15.000Z",
+    "display_text_range": [
+      15,
+      35
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T21:02:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117346570878492763"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1528943647185678336",
+          "start": 0,
+          "username": "LeadingReport"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117346570878492763",
+    "in_reply_to_user_id": "1528943647185678336",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117047493355823240",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@LeadingReport ? I’m at the bottom🥵"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 6973,
+        "height": 644,
+        "media_key": "13_2117047469972307968",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2117047469972307968/img/jsDTmzwir7AfFpY1.jpg",
+        "public_metrics": {
+          "view_count": 1018322
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117047469972307968/vid/avc1/494x270/j9FDvBWdbRYLIiZj.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117047469972307968/vid/avc1/658x360/ejRUfNbhyZXWwAzk.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117047469972307968/vid/avc1/1180x644/67GuBZmS48C_Z7FQ.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2117047469972307968/pl/KOPqPM83N5bdif5x.m3u8"
+          }
+        ],
+        "width": 1180
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1418942200457662477",
+        "conversation_id": "2117047493355823240",
+        "created_at": "2026-11-02T20:02:15.000Z",
+        "display_text_range": [
+          15,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T21:02:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117346570878492763"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1528943647185678336",
+              "start": 0,
+              "username": "LeadingReport"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117346570878492763",
+        "in_reply_to_user_id": "1528943647185678336",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117047493355823240",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LeadingReport ? I’m at the bottom🥵"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2117047469972307968"
+          ]
+        },
+        "author_id": "1528943647185678336",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "45th US President, Donald Trump",
+              "id": "799022225751871488",
+              "name": "Donald Trump"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "description": "45th US President, Donald Trump",
+              "id": "799022225751871488",
+              "name": "Donald Trump"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "45th US President, Donald Trump",
+              "id": "799022225751871488",
+              "name": "Donald Trump"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291447199595782144",
+              "name": "United States politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "Brought to you by @Polymarket. Get live, unbiased 2024 election forecasts: https://polymarket.com/elections\n",
+              "id": "1836137739353292800",
+              "name": "2024 US Election"
+            }
+          }
+        ],
+        "conversation_id": "2117047493355823240",
+        "created_at": "2026-11-02T00:13:49.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T01:13:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117047493355823240"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/DW5eEsdrbh",
+              "end": 47,
+              "expanded_url": "https://x.com/LeadingReport/status/2117047493355823240/video/1",
+              "media_key": "13_2117047469972307968",
+              "start": 24,
+              "url": "https://t.co/DW5eEsdrbh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117047493355823240",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2117047469972307968"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3679,
+          "impression_count": 2697709,
+          "like_count": 9837,
+          "quote_count": 497,
+          "reply_count": 210,
+          "retweet_count": 896
+        },
+        "reply_settings": "everyone",
+        "text": "Trump: “Go baby… uhhh.” https://t.co/DW5eEsdrbh"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-07-24T14:32:49.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "FR",
+              "full_name": "France",
+              "geo": {
+                "coordinates": [
+                  2.0,
+                  46.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "UoN | Chemistry and Biomedical Engineering | Deutsch／Français／English／中文 | 里号@Rika202601｜❤️@OnlyFoFemboy ｜https://t.co/SkIEbWWWI1",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 88,
+                "start": 77,
+                "username": "Rika202601"
+              },
+              {
+                "end": 104,
+                "start": 91,
+                "username": "OnlyFoFemboy"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/rika10709",
+                "end": 129,
+                "expanded_url": "https://ngl.link/rika10709",
+                "start": 106,
+                "url": "https://t.co/SkIEbWWWI1"
+              }
+            ]
+          }
+        },
+        "id": "1418942200457662477",
+        "is_identity_verified": false,
+        "location": "France",
+        "most_recent_tweet_id": "2117346570878492763",
+        "name": "Rika☁️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1418942200457662477/1791201732",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1999113442435756032/U0INDL6a_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7646,
+          "following_count": 3805,
+          "like_count": 89003,
+          "listed_count": 9,
+          "media_count": 514,
+          "tweet_count": 11052
+        },
+        "url": "",
+        "username": "Rikka_Ela",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-05-24T03:39:54.000Z",
+        "description": "Leading source for breaking news.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "theleadingreport.com",
+                "end": 23,
+                "expanded_url": "http://theleadingreport.com",
+                "start": 0,
+                "url": "https://t.co/XVDyDAgScW"
+              }
+            ]
+          }
+        },
+        "id": "1528943647185678336",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117346504591409427",
+        "name": "Leading Report",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1528943647185678336/1735241228",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1945229821505568768/z05xtDu4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1011022,
+          "following_count": 4,
+          "like_count": 50,
+          "listed_count": 3308,
+          "media_count": 4175,
+          "tweet_count": 16605
+        },
+        "url": "https://t.co/XVDyDAgScW",
+        "username": "LeadingReport",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

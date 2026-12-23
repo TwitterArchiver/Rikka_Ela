@@ -1,0 +1,295 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1418942200457662477",
+    "conversation_id": "2112247454200418328",
+    "created_at": "2026-10-19T19:13:02.000Z",
+    "display_text_range": [
+      16,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T20:13:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112260753440772167"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1357977098963611648",
+          "start": 0,
+          "username": "iiTzTimmy_fake"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112260753440772167",
+    "in_reply_to_user_id": "1357977098963611648",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112247454200418328",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@iiTzTimmy_fake 我也想穿…..🥺"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1920,
+        "media_key": "3_2112247436324290560",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVA12ifWwAAUEEH.jpg",
+        "width": 960
+      },
+      {
+        "height": 1920,
+        "media_key": "3_2112247446013190144",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVA13GlXoAAUqFF.jpg",
+        "width": 960
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1418942200457662477",
+        "conversation_id": "2112247454200418328",
+        "created_at": "2026-10-19T19:13:02.000Z",
+        "display_text_range": [
+          16,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T20:13:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112260753440772167"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1357977098963611648",
+              "start": 0,
+              "username": "iiTzTimmy_fake"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112260753440772167",
+        "in_reply_to_user_id": "1357977098963611648",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112247454200418328",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@iiTzTimmy_fake 我也想穿…..🥺"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112247436324290560",
+            "3_2112247446013190144"
+          ]
+        },
+        "author_id": "1357977098963611648",
+        "conversation_id": "2112247454200418328",
+        "created_at": "2026-10-19T18:20:11.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T19:20:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112247454200418328"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/MsD01qn8mX",
+              "end": 68,
+              "expanded_url": "https://x.com/iiTzTimmy_fake/status/2112247454200418328/photo/1",
+              "media_key": "3_2112247436324290560",
+              "start": 45,
+              "url": "https://t.co/MsD01qn8mX"
+            },
+            {
+              "display_url": "pic.x.com/MsD01qn8mX",
+              "end": 68,
+              "expanded_url": "https://x.com/iiTzTimmy_fake/status/2112247454200418328/photo/1",
+              "media_key": "3_2112247446013190144",
+              "start": 45,
+              "url": "https://t.co/MsD01qn8mX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112247454200418328",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112247436324290560"
+          },
+          {
+            "media_key": "3_2112247446013190144"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 128,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我发现了一个cos小葱的好办法，只需要买假毛就够了！p2好喜欢好喜欢这种衣服，哪里有卖呀 https://t.co/MsD01qn8mX"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-07-24T14:32:49.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "FR",
+              "full_name": "France",
+              "geo": {
+                "coordinates": [
+                  2.0,
+                  46.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "UoN | Chemistry and Biomedical Engineering | Deutsch／Français／English／中文 | 里号@Rika202601｜❤️@OnlyFoFemboy ｜https://t.co/SkIEbWWWI1",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 88,
+                "start": 77,
+                "username": "Rika202601"
+              },
+              {
+                "end": 104,
+                "start": 91,
+                "username": "OnlyFoFemboy"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/rika10709",
+                "end": 129,
+                "expanded_url": "https://ngl.link/rika10709",
+                "start": 106,
+                "url": "https://t.co/SkIEbWWWI1"
+              }
+            ]
+          }
+        },
+        "id": "1418942200457662477",
+        "is_identity_verified": false,
+        "location": "France",
+        "most_recent_tweet_id": "2112260753440772167",
+        "name": "Rika☁️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1418942200457662477/1791201732",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1999113442435756032/U0INDL6a_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7253,
+          "following_count": 3795,
+          "like_count": 88079,
+          "listed_count": 8,
+          "media_count": 500,
+          "tweet_count": 10830
+        },
+        "url": "",
+        "username": "Rikka_Ela",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-02-06T08:59:16.000Z",
+        "description": "Apex Legends  Player🎮 master |  le♀ |  Aviation enthusiasts｜photographer📷｜Sony α6100",
+        "id": "1357977098963611648",
+        "is_identity_verified": false,
+        "location": "Macau",
+        "most_recent_tweet_id": "2112247454200418328",
+        "name": "iitz_sora✈",
+        "pinned_tweet_id": "2099530866611679571",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1357977098963611648/1718874652",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2076588179180912640/XweR79BW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17055,
+          "following_count": 1959,
+          "like_count": 7582,
+          "listed_count": 45,
+          "media_count": 1521,
+          "tweet_count": 11621
+        },
+        "url": "",
+        "username": "iiTzTimmy_fake",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

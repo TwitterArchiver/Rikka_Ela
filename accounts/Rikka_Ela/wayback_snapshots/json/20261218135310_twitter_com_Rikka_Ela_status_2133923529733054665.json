@@ -1,0 +1,759 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2133916732763049984"
+      ],
+      "media_source_tweet_id": [
+        "2133916767181549665"
+      ]
+    },
+    "author_id": "1418942200457662477",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2133923529733054665",
+    "created_at": "2026-12-18T13:53:10.000Z",
+    "display_text_range": [
+      0,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-18T14:53:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133923529733054665"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "870348734147608576",
+          "start": 3,
+          "username": "graffitiGW"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Xc3988qEob",
+          "end": 44,
+          "expanded_url": "https://x.com/graffitiGW/status/2133916767181549665/photo/1",
+          "media_key": "3_2133916732763049984",
+          "start": 21,
+          "url": "https://t.co/Xc3988qEob"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133923529733054665",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2133916732763049984"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 47
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133916767181549665",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @graffitiGW: フロム絵 https://t.co/Xc3988qEob"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1464,
+        "media_key": "3_2133916732763049984",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZ0x9mSakAApCdW.jpg",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2133916732712755200",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZ0x9mGbIAAeFh8.jpg",
+        "width": 1366
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2133916732721143808",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZ0x9mIbIAAURek.jpg",
+        "width": 1366
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2133916732683325440",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZ0x9l_aEAA32z0.jpg",
+        "width": 1342
+      },
+      {
+        "height": 848,
+        "media_key": "3_2133916732779814912",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZ0x9mWaYAAPi8p.jpg",
+        "width": 509
+      },
+      {
+        "height": 848,
+        "media_key": "3_2133916732737908736",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZ0x9mMa8AApgRn.jpg",
+        "width": 606
+      },
+      {
+        "height": 1280,
+        "media_key": "3_2133916732683333632",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZ0x9l_aMAAln3t.jpg",
+        "width": 720
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2133916732679200769",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZ0x9l-bIAEI5Je.jpg",
+        "width": 1286
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2133916732704354304",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZ0x9mEa8AAhPJ9.jpg",
+        "width": 1288
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2133916732679208960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZ0x9l-bQAAGBTp.jpg",
+        "width": 1286
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2133916732716961792",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZ0x9mHbUAAB5LY.jpg",
+        "width": 1286
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2133916732700200960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZ0x9mDbkAAo_j9.jpg",
+        "width": 1286
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2133916732779892737",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZ0x9mWbkAEKPbu.jpg",
+        "width": 1286
+      },
+      {
+        "height": 1024,
+        "media_key": "3_2133916732775628800",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZ0x9mVagAAJg3Y.jpg",
+        "width": 585
+      },
+      {
+        "height": 1286,
+        "media_key": "3_2133916732821745664",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZ0x9mgaMAAJiyF.jpg",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2133916732792455169",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZ0x9mZbQAErHSC.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2133916732847013889",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZ0x9mmbwAEwCIy.jpg",
+        "width": 1286
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2133916732771459074",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZ0x9mUa4AIQP5L.jpg",
+        "width": 1052
+      },
+      {
+        "height": 1093,
+        "media_key": "3_2133916732817620992",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZ0x9mfbQAAEBNf.jpg",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2133916732834394113",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZ0x9mjbMAE7Lls.jpg",
+        "width": 1463
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2133916732763049984"
+          ],
+          "media_source_tweet_id": [
+            "2133916767181549665"
+          ]
+        },
+        "author_id": "1418942200457662477",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2133923529733054665",
+        "created_at": "2026-12-18T13:53:10.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T14:53:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133923529733054665"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "870348734147608576",
+              "start": 3,
+              "username": "graffitiGW"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Xc3988qEob",
+              "end": 44,
+              "expanded_url": "https://x.com/graffitiGW/status/2133916767181549665/photo/1",
+              "media_key": "3_2133916732763049984",
+              "start": 21,
+              "url": "https://t.co/Xc3988qEob"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133923529733054665",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2133916732763049984"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 47
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133916767181549665",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @graffitiGW: フロム絵 https://t.co/Xc3988qEob"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2133916732763049984",
+            "3_2133916732712755200",
+            "3_2133916732721143808",
+            "3_2133916732683325440",
+            "3_2133916732779814912",
+            "3_2133916732737908736",
+            "3_2133916732683333632",
+            "3_2133916732679200769",
+            "3_2133916732704354304",
+            "3_2133916732679208960",
+            "3_2133916732716961792",
+            "3_2133916732700200960",
+            "3_2133916732779892737",
+            "3_2133916732775628800",
+            "3_2133916732821745664",
+            "3_2133916732792455169",
+            "3_2133916732847013889",
+            "3_2133916732771459074",
+            "3_2133916732817620992",
+            "3_2133916732834394113"
+          ]
+        },
+        "author_id": "870348734147608576",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2133916767181549665",
+        "created_at": "2026-12-18T13:26:18.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T14:26:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133916767181549665"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Xc3988qEob",
+              "end": 28,
+              "expanded_url": "https://x.com/graffitiGW/status/2133916767181549665/photo/1",
+              "media_key": "3_2133916732763049984",
+              "start": 5,
+              "url": "https://t.co/Xc3988qEob"
+            },
+            {
+              "display_url": "pic.x.com/Xc3988qEob",
+              "end": 28,
+              "expanded_url": "https://x.com/graffitiGW/status/2133916767181549665/photo/2",
+              "media_key": "3_2133916732712755200",
+              "start": 5,
+              "url": "https://t.co/Xc3988qEob"
+            },
+            {
+              "display_url": "pic.x.com/Xc3988qEob",
+              "end": 28,
+              "expanded_url": "https://x.com/graffitiGW/status/2133916767181549665/photo/3",
+              "media_key": "3_2133916732721143808",
+              "start": 5,
+              "url": "https://t.co/Xc3988qEob"
+            },
+            {
+              "display_url": "pic.x.com/Xc3988qEob",
+              "end": 28,
+              "expanded_url": "https://x.com/graffitiGW/status/2133916767181549665/photo/4",
+              "media_key": "3_2133916732683325440",
+              "start": 5,
+              "url": "https://t.co/Xc3988qEob"
+            },
+            {
+              "display_url": "pic.x.com/Xc3988qEob",
+              "end": 28,
+              "expanded_url": "https://x.com/graffitiGW/status/2133916767181549665/photo/5",
+              "media_key": "3_2133916732779814912",
+              "start": 5,
+              "url": "https://t.co/Xc3988qEob"
+            },
+            {
+              "display_url": "pic.x.com/Xc3988qEob",
+              "end": 28,
+              "expanded_url": "https://x.com/graffitiGW/status/2133916767181549665/photo/6",
+              "media_key": "3_2133916732737908736",
+              "start": 5,
+              "url": "https://t.co/Xc3988qEob"
+            },
+            {
+              "display_url": "pic.x.com/Xc3988qEob",
+              "end": 28,
+              "expanded_url": "https://x.com/graffitiGW/status/2133916767181549665/photo/7",
+              "media_key": "3_2133916732683333632",
+              "start": 5,
+              "url": "https://t.co/Xc3988qEob"
+            },
+            {
+              "display_url": "pic.x.com/Xc3988qEob",
+              "end": 28,
+              "expanded_url": "https://x.com/graffitiGW/status/2133916767181549665/photo/8",
+              "media_key": "3_2133916732679200769",
+              "start": 5,
+              "url": "https://t.co/Xc3988qEob"
+            },
+            {
+              "display_url": "pic.x.com/Xc3988qEob",
+              "end": 28,
+              "expanded_url": "https://x.com/graffitiGW/status/2133916767181549665/photo/9",
+              "media_key": "3_2133916732704354304",
+              "start": 5,
+              "url": "https://t.co/Xc3988qEob"
+            },
+            {
+              "display_url": "pic.x.com/Xc3988qEob",
+              "end": 28,
+              "expanded_url": "https://x.com/graffitiGW/status/2133916767181549665/photo/10",
+              "media_key": "3_2133916732679208960",
+              "start": 5,
+              "url": "https://t.co/Xc3988qEob"
+            },
+            {
+              "display_url": "pic.x.com/Xc3988qEob",
+              "end": 28,
+              "expanded_url": "https://x.com/graffitiGW/status/2133916767181549665/photo/11",
+              "media_key": "3_2133916732716961792",
+              "start": 5,
+              "url": "https://t.co/Xc3988qEob"
+            },
+            {
+              "display_url": "pic.x.com/Xc3988qEob",
+              "end": 28,
+              "expanded_url": "https://x.com/graffitiGW/status/2133916767181549665/photo/12",
+              "media_key": "3_2133916732700200960",
+              "start": 5,
+              "url": "https://t.co/Xc3988qEob"
+            },
+            {
+              "display_url": "pic.x.com/Xc3988qEob",
+              "end": 28,
+              "expanded_url": "https://x.com/graffitiGW/status/2133916767181549665/photo/13",
+              "media_key": "3_2133916732779892737",
+              "start": 5,
+              "url": "https://t.co/Xc3988qEob"
+            },
+            {
+              "display_url": "pic.x.com/Xc3988qEob",
+              "end": 28,
+              "expanded_url": "https://x.com/graffitiGW/status/2133916767181549665/photo/14",
+              "media_key": "3_2133916732775628800",
+              "start": 5,
+              "url": "https://t.co/Xc3988qEob"
+            },
+            {
+              "display_url": "pic.x.com/Xc3988qEob",
+              "end": 28,
+              "expanded_url": "https://x.com/graffitiGW/status/2133916767181549665/photo/15",
+              "media_key": "3_2133916732821745664",
+              "start": 5,
+              "url": "https://t.co/Xc3988qEob"
+            },
+            {
+              "display_url": "pic.x.com/Xc3988qEob",
+              "end": 28,
+              "expanded_url": "https://x.com/graffitiGW/status/2133916767181549665/photo/16",
+              "media_key": "3_2133916732792455169",
+              "start": 5,
+              "url": "https://t.co/Xc3988qEob"
+            },
+            {
+              "display_url": "pic.x.com/Xc3988qEob",
+              "end": 28,
+              "expanded_url": "https://x.com/graffitiGW/status/2133916767181549665/photo/17",
+              "media_key": "3_2133916732847013889",
+              "start": 5,
+              "url": "https://t.co/Xc3988qEob"
+            },
+            {
+              "display_url": "pic.x.com/Xc3988qEob",
+              "end": 28,
+              "expanded_url": "https://x.com/graffitiGW/status/2133916767181549665/photo/18",
+              "media_key": "3_2133916732771459074",
+              "start": 5,
+              "url": "https://t.co/Xc3988qEob"
+            },
+            {
+              "display_url": "pic.x.com/Xc3988qEob",
+              "end": 28,
+              "expanded_url": "https://x.com/graffitiGW/status/2133916767181549665/photo/19",
+              "media_key": "3_2133916732817620992",
+              "start": 5,
+              "url": "https://t.co/Xc3988qEob"
+            },
+            {
+              "display_url": "pic.x.com/Xc3988qEob",
+              "end": 28,
+              "expanded_url": "https://x.com/graffitiGW/status/2133916767181549665/photo/20",
+              "media_key": "3_2133916732834394113",
+              "start": 5,
+              "url": "https://t.co/Xc3988qEob"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133916767181549665",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2133916732763049984"
+          },
+          {
+            "media_key": "3_2133916732712755200"
+          },
+          {
+            "media_key": "3_2133916732721143808"
+          },
+          {
+            "media_key": "3_2133916732683325440"
+          },
+          {
+            "media_key": "3_2133916732779814912"
+          },
+          {
+            "media_key": "3_2133916732737908736"
+          },
+          {
+            "media_key": "3_2133916732683333632"
+          },
+          {
+            "media_key": "3_2133916732679200769"
+          },
+          {
+            "media_key": "3_2133916732704354304"
+          },
+          {
+            "media_key": "3_2133916732679208960"
+          },
+          {
+            "media_key": "3_2133916732716961792"
+          },
+          {
+            "media_key": "3_2133916732700200960"
+          },
+          {
+            "media_key": "3_2133916732779892737"
+          },
+          {
+            "media_key": "3_2133916732775628800"
+          },
+          {
+            "media_key": "3_2133916732821745664"
+          },
+          {
+            "media_key": "3_2133916732792455169"
+          },
+          {
+            "media_key": "3_2133916732847013889"
+          },
+          {
+            "media_key": "3_2133916732771459074"
+          },
+          {
+            "media_key": "3_2133916732817620992"
+          },
+          {
+            "media_key": "3_2133916732834394113"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 21,
+          "impression_count": 1789,
+          "like_count": 223,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 47
+        },
+        "reply_settings": "everyone",
+        "text": "フロム絵 https://t.co/Xc3988qEob"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-07-24T14:32:49.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "FR",
+              "full_name": "France",
+              "geo": {
+                "coordinates": [
+                  2.0,
+                  46.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "UoN | Chemistry and Biomedical Engineering | Deutsch／Français／English／中文 | 里号@Rika202601｜❤️@OnlyFoFemboy ｜https://t.co/SkIEbWWWI1",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 88,
+                "start": 77,
+                "username": "Rika202601"
+              },
+              {
+                "end": 104,
+                "start": 91,
+                "username": "OnlyFoFemboy"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/rika10709",
+                "end": 129,
+                "expanded_url": "https://ngl.link/rika10709",
+                "start": 106,
+                "url": "https://t.co/SkIEbWWWI1"
+              }
+            ]
+          }
+        },
+        "id": "1418942200457662477",
+        "is_identity_verified": false,
+        "location": "France",
+        "most_recent_tweet_id": "2133923529733054665",
+        "name": "Rika☁️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1418942200457662477/1791201732",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117651099922419712/NMfik2rX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7761,
+          "following_count": 3863,
+          "like_count": 92113,
+          "listed_count": 9,
+          "media_count": 563,
+          "tweet_count": 11769
+        },
+        "url": "",
+        "username": "Rikka_Ela",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-06-01T18:38:03.000Z",
+        "description": "絵を描いています。お仕事、個人依頼はDMもしくはこちらからcommission→fencer.k.t.k@gmail.com \nSkeb→ https://t.co/SZVjlJIMBj\nFANBOX→https://t.co/URdyvtZMjK",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "skeb.jp/@graffitiGW",
+                "end": 93,
+                "expanded_url": "https://skeb.jp/@graffitiGW",
+                "start": 70,
+                "url": "https://t.co/SZVjlJIMBj"
+              },
+              {
+                "display_url": "graffiti.fanbox.cc",
+                "end": 124,
+                "expanded_url": "https://graffiti.fanbox.cc",
+                "start": 101,
+                "url": "https://t.co/URdyvtZMjK"
+              }
+            ]
+          }
+        },
+        "id": "870348734147608576",
+        "is_identity_verified": false,
+        "location": "無断転載、生成AIへの使用を禁止",
+        "most_recent_tweet_id": "2133916767181549665",
+        "name": "剣士",
+        "pinned_tweet_id": "2132862556285092047",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/870348734147608576/1793104065",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1889970344657846272/JjIYko4F_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 37906,
+          "following_count": 1226,
+          "like_count": 33802,
+          "listed_count": 246,
+          "media_count": 668,
+          "tweet_count": 18386
+        },
+        "url": "",
+        "username": "graffitiGW",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

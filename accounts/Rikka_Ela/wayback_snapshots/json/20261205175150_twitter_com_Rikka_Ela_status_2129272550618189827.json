@@ -1,0 +1,747 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2129272466530787330",
+        "3_2129272466497302528",
+        "3_2129272466463735808",
+        "3_2129272466488860672",
+        "3_2129272466488819712",
+        "3_2129272466472144896",
+        "3_2129272466505596928",
+        "3_2129272466484699136",
+        "3_2129272466455322624"
+      ]
+    },
+    "author_id": "1418942200457662477",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Television shows from around the world",
+          "id": "3",
+          "name": "TV Shows"
+        },
+        "entity": {
+          "id": "10053653751",
+          "name": "Premier League"
+        }
+      },
+      {
+        "domain": {
+          "id": "6",
+          "name": "Sports Event"
+        },
+        "entity": {
+          "id": "2067968463679651840",
+          "name": "Leeds United vs Ipswich Town"
+        }
+      },
+      {
+        "domain": {
+          "description": "Types of sports, like soccer and basketball",
+          "id": "11",
+          "name": "Sport"
+        },
+        "entity": {
+          "id": "733756536430809088",
+          "name": "Soccer"
+        }
+      },
+      {
+        "domain": {
+          "description": "A sports team organization, like Arsenal and the Boston Celtics",
+          "id": "12",
+          "name": "Sports Team"
+        },
+        "entity": {
+          "id": "731226232184954880",
+          "name": "Leeds United"
+        }
+      },
+      {
+        "domain": {
+          "description": "",
+          "id": "26",
+          "name": "Sports League"
+        },
+        "entity": {
+          "id": "733756526872006656",
+          "name": "Premier League"
+        }
+      },
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "id": "2067968463679651840",
+          "name": "Leeds United vs Ipswich Town"
+        }
+      },
+      {
+        "domain": {
+          "description": "Sports Event specific to Soccer matches",
+          "id": "43",
+          "name": "Soccer Match"
+        },
+        "entity": {
+          "id": "2067968463679651840",
+          "name": "Leeds United vs Ipswich Town"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to sports nutrition, athletic apparel, sports apps, fitness venues",
+          "id": "1557697289971322880",
+          "name": "Sports & Fitness Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "731226232184954880",
+          "name": "Leeds United"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "733756526872006656",
+          "name": "Premier League"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "733756536430809088",
+          "name": "Soccer"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Sports",
+          "id": "847900493514891265",
+          "name": "Sports"
+        }
+      },
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "id": "733756526872006656",
+          "name": "Premier League"
+        }
+      }
+    ],
+    "conversation_id": "2129272550618189827",
+    "created_at": "2026-12-05T17:51:50.000Z",
+    "display_text_range": [
+      0,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-05T18:51:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2129272550618189827"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/Wn3EZKudVI",
+          "end": 53,
+          "expanded_url": "https://x.com/Rikka_Ela/status/2129272550618189827/photo/1",
+          "media_key": "3_2129272466530787330",
+          "start": 30,
+          "url": "https://t.co/Wn3EZKudVI"
+        },
+        {
+          "display_url": "pic.x.com/Wn3EZKudVI",
+          "end": 53,
+          "expanded_url": "https://x.com/Rikka_Ela/status/2129272550618189827/photo/2",
+          "media_key": "3_2129272466497302528",
+          "start": 30,
+          "url": "https://t.co/Wn3EZKudVI"
+        },
+        {
+          "display_url": "pic.x.com/Wn3EZKudVI",
+          "end": 53,
+          "expanded_url": "https://x.com/Rikka_Ela/status/2129272550618189827/photo/3",
+          "media_key": "3_2129272466463735808",
+          "start": 30,
+          "url": "https://t.co/Wn3EZKudVI"
+        },
+        {
+          "display_url": "pic.x.com/Wn3EZKudVI",
+          "end": 53,
+          "expanded_url": "https://x.com/Rikka_Ela/status/2129272550618189827/photo/4",
+          "media_key": "3_2129272466488860672",
+          "start": 30,
+          "url": "https://t.co/Wn3EZKudVI"
+        },
+        {
+          "display_url": "pic.x.com/Wn3EZKudVI",
+          "end": 53,
+          "expanded_url": "https://x.com/Rikka_Ela/status/2129272550618189827/photo/5",
+          "media_key": "3_2129272466488819712",
+          "start": 30,
+          "url": "https://t.co/Wn3EZKudVI"
+        },
+        {
+          "display_url": "pic.x.com/Wn3EZKudVI",
+          "end": 53,
+          "expanded_url": "https://x.com/Rikka_Ela/status/2129272550618189827/photo/6",
+          "media_key": "3_2129272466472144896",
+          "start": 30,
+          "url": "https://t.co/Wn3EZKudVI"
+        },
+        {
+          "display_url": "pic.x.com/Wn3EZKudVI",
+          "end": 53,
+          "expanded_url": "https://x.com/Rikka_Ela/status/2129272550618189827/photo/7",
+          "media_key": "3_2129272466505596928",
+          "start": 30,
+          "url": "https://t.co/Wn3EZKudVI"
+        },
+        {
+          "display_url": "pic.x.com/Wn3EZKudVI",
+          "end": 53,
+          "expanded_url": "https://x.com/Rikka_Ela/status/2129272550618189827/photo/8",
+          "media_key": "3_2129272466484699136",
+          "start": 30,
+          "url": "https://t.co/Wn3EZKudVI"
+        },
+        {
+          "display_url": "pic.x.com/Wn3EZKudVI",
+          "end": 53,
+          "expanded_url": "https://x.com/Rikka_Ela/status/2129272550618189827/photo/9",
+          "media_key": "3_2129272466455322624",
+          "start": 30,
+          "url": "https://t.co/Wn3EZKudVI"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129272550618189827",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2129272466530787330"
+      },
+      {
+        "media_key": "3_2129272466497302528"
+      },
+      {
+        "media_key": "3_2129272466463735808"
+      },
+      {
+        "media_key": "3_2129272466488860672"
+      },
+      {
+        "media_key": "3_2129272466488819712"
+      },
+      {
+        "media_key": "3_2129272466472144896"
+      },
+      {
+        "media_key": "3_2129272466505596928"
+      },
+      {
+        "media_key": "3_2129272466484699136"
+      },
+      {
+        "media_key": "3_2129272466455322624"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 2,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "🇬🇧Leeds\n好无聊的城市😾但是很热闹，也比较毛绒绒（？ https://t.co/Wn3EZKudVI"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2129272466530787330",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYyyBuWWYAIBsBr.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2129272466497302528",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYyyBuOXcAABDa1.jpg",
+        "width": 1536
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2129272466463735808",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYyyBuGXQAAqvDb.jpg",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2129272466488860672",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYyyBuMWoAA47EJ.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2129272466488819712",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYyyBuMWAAAbhQ-.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2129272466472144896",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYyyBuIXkAAXFqq.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2129272466505596928",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYyyBuQWAAA2XHE.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2129272466484699136",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYyyBuLXIAA20z4.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2129272466455322624",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYyyBuEW4AAoxgK.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129272466530787330",
+            "3_2129272466497302528",
+            "3_2129272466463735808",
+            "3_2129272466488860672",
+            "3_2129272466488819712",
+            "3_2129272466472144896",
+            "3_2129272466505596928",
+            "3_2129272466484699136",
+            "3_2129272466455322624"
+          ]
+        },
+        "author_id": "1418942200457662477",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10053653751",
+              "name": "Premier League"
+            }
+          },
+          {
+            "domain": {
+              "id": "6",
+              "name": "Sports Event"
+            },
+            "entity": {
+              "id": "2067968463679651840",
+              "name": "Leeds United vs Ipswich Town"
+            }
+          },
+          {
+            "domain": {
+              "description": "Types of sports, like soccer and basketball",
+              "id": "11",
+              "name": "Sport"
+            },
+            "entity": {
+              "id": "733756536430809088",
+              "name": "Soccer"
+            }
+          },
+          {
+            "domain": {
+              "description": "A sports team organization, like Arsenal and the Boston Celtics",
+              "id": "12",
+              "name": "Sports Team"
+            },
+            "entity": {
+              "id": "731226232184954880",
+              "name": "Leeds United"
+            }
+          },
+          {
+            "domain": {
+              "description": "",
+              "id": "26",
+              "name": "Sports League"
+            },
+            "entity": {
+              "id": "733756526872006656",
+              "name": "Premier League"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "2067968463679651840",
+              "name": "Leeds United vs Ipswich Town"
+            }
+          },
+          {
+            "domain": {
+              "description": "Sports Event specific to Soccer matches",
+              "id": "43",
+              "name": "Soccer Match"
+            },
+            "entity": {
+              "id": "2067968463679651840",
+              "name": "Leeds United vs Ipswich Town"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to sports nutrition, athletic apparel, sports apps, fitness venues",
+              "id": "1557697289971322880",
+              "name": "Sports & Fitness Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "731226232184954880",
+              "name": "Leeds United"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "733756526872006656",
+              "name": "Premier League"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "733756536430809088",
+              "name": "Soccer"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Sports",
+              "id": "847900493514891265",
+              "name": "Sports"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "733756526872006656",
+              "name": "Premier League"
+            }
+          }
+        ],
+        "conversation_id": "2129272550618189827",
+        "created_at": "2026-12-05T17:51:50.000Z",
+        "display_text_range": [
+          0,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T18:51:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129272550618189827"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Wn3EZKudVI",
+              "end": 53,
+              "expanded_url": "https://x.com/Rikka_Ela/status/2129272550618189827/photo/1",
+              "media_key": "3_2129272466530787330",
+              "start": 30,
+              "url": "https://t.co/Wn3EZKudVI"
+            },
+            {
+              "display_url": "pic.x.com/Wn3EZKudVI",
+              "end": 53,
+              "expanded_url": "https://x.com/Rikka_Ela/status/2129272550618189827/photo/2",
+              "media_key": "3_2129272466497302528",
+              "start": 30,
+              "url": "https://t.co/Wn3EZKudVI"
+            },
+            {
+              "display_url": "pic.x.com/Wn3EZKudVI",
+              "end": 53,
+              "expanded_url": "https://x.com/Rikka_Ela/status/2129272550618189827/photo/3",
+              "media_key": "3_2129272466463735808",
+              "start": 30,
+              "url": "https://t.co/Wn3EZKudVI"
+            },
+            {
+              "display_url": "pic.x.com/Wn3EZKudVI",
+              "end": 53,
+              "expanded_url": "https://x.com/Rikka_Ela/status/2129272550618189827/photo/4",
+              "media_key": "3_2129272466488860672",
+              "start": 30,
+              "url": "https://t.co/Wn3EZKudVI"
+            },
+            {
+              "display_url": "pic.x.com/Wn3EZKudVI",
+              "end": 53,
+              "expanded_url": "https://x.com/Rikka_Ela/status/2129272550618189827/photo/5",
+              "media_key": "3_2129272466488819712",
+              "start": 30,
+              "url": "https://t.co/Wn3EZKudVI"
+            },
+            {
+              "display_url": "pic.x.com/Wn3EZKudVI",
+              "end": 53,
+              "expanded_url": "https://x.com/Rikka_Ela/status/2129272550618189827/photo/6",
+              "media_key": "3_2129272466472144896",
+              "start": 30,
+              "url": "https://t.co/Wn3EZKudVI"
+            },
+            {
+              "display_url": "pic.x.com/Wn3EZKudVI",
+              "end": 53,
+              "expanded_url": "https://x.com/Rikka_Ela/status/2129272550618189827/photo/7",
+              "media_key": "3_2129272466505596928",
+              "start": 30,
+              "url": "https://t.co/Wn3EZKudVI"
+            },
+            {
+              "display_url": "pic.x.com/Wn3EZKudVI",
+              "end": 53,
+              "expanded_url": "https://x.com/Rikka_Ela/status/2129272550618189827/photo/8",
+              "media_key": "3_2129272466484699136",
+              "start": 30,
+              "url": "https://t.co/Wn3EZKudVI"
+            },
+            {
+              "display_url": "pic.x.com/Wn3EZKudVI",
+              "end": 53,
+              "expanded_url": "https://x.com/Rikka_Ela/status/2129272550618189827/photo/9",
+              "media_key": "3_2129272466455322624",
+              "start": 30,
+              "url": "https://t.co/Wn3EZKudVI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129272550618189827",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129272466530787330"
+          },
+          {
+            "media_key": "3_2129272466497302528"
+          },
+          {
+            "media_key": "3_2129272466463735808"
+          },
+          {
+            "media_key": "3_2129272466488860672"
+          },
+          {
+            "media_key": "3_2129272466488819712"
+          },
+          {
+            "media_key": "3_2129272466472144896"
+          },
+          {
+            "media_key": "3_2129272466505596928"
+          },
+          {
+            "media_key": "3_2129272466484699136"
+          },
+          {
+            "media_key": "3_2129272466455322624"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "🇬🇧Leeds\n好无聊的城市😾但是很热闹，也比较毛绒绒（？ https://t.co/Wn3EZKudVI"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-07-24T14:32:49.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "FR",
+              "full_name": "France",
+              "geo": {
+                "coordinates": [
+                  2.0,
+                  46.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "UoN | Chemistry and Biomedical Engineering | Deutsch／Français／English／中文 | 里号@Rika202601｜❤️@OnlyFoFemboy ｜https://t.co/SkIEbWWWI1",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 88,
+                "start": 77,
+                "username": "Rika202601"
+              },
+              {
+                "end": 104,
+                "start": 91,
+                "username": "OnlyFoFemboy"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/rika10709",
+                "end": 129,
+                "expanded_url": "https://ngl.link/rika10709",
+                "start": 106,
+                "url": "https://t.co/SkIEbWWWI1"
+              }
+            ]
+          }
+        },
+        "id": "1418942200457662477",
+        "is_identity_verified": false,
+        "location": "France",
+        "most_recent_tweet_id": "2129272550618189827",
+        "name": "Rika☁️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1418942200457662477/1791201732",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117651099922419712/NMfik2rX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7749,
+          "following_count": 3846,
+          "like_count": 91094,
+          "listed_count": 9,
+          "media_count": 555,
+          "tweet_count": 11565
+        },
+        "url": "",
+        "username": "Rikka_Ela",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

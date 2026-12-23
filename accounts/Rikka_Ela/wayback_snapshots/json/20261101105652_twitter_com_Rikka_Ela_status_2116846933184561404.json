@@ -1,0 +1,326 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1418942200457662477",
+    "conversation_id": "2116697070853906831",
+    "created_at": "2026-11-01T10:56:52.000Z",
+    "display_text_range": [
+      28,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T11:56:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116846933184561404"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1069931275698335744",
+          "start": 0,
+          "username": "TponyS_xiaoma"
+        },
+        {
+          "end": 27,
+          "id": "1622346900824522752",
+          "start": 15,
+          "username": "Miatta_Leon"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116846933184561404",
+    "in_reply_to_user_id": "1069931275698335744",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116697070853906831",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@TponyS_xiaoma @Miatta_Leon 🫡"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2214,
+        "media_key": "3_2116697064952430592",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWAExA2aAAAcEz3.jpg",
+        "width": 1841
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1418942200457662477",
+        "conversation_id": "2116697070853906831",
+        "created_at": "2026-11-01T10:56:52.000Z",
+        "display_text_range": [
+          28,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T11:56:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116846933184561404"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1069931275698335744",
+              "start": 0,
+              "username": "TponyS_xiaoma"
+            },
+            {
+              "end": 27,
+              "id": "1622346900824522752",
+              "start": 15,
+              "username": "Miatta_Leon"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116846933184561404",
+        "in_reply_to_user_id": "1069931275698335744",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116697070853906831",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@TponyS_xiaoma @Miatta_Leon 🫡"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116697064952430592"
+          ]
+        },
+        "author_id": "1069931275698335744",
+        "conversation_id": "2116697070853906831",
+        "created_at": "2026-11-01T01:01:22.000Z",
+        "display_text_range": [
+          0,
+          92
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T02:01:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116697070853906831"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/wGyGGtAflT",
+              "end": 116,
+              "expanded_url": "https://x.com/TponyS_xiaoma/status/2116697070853906831/photo/1",
+              "media_key": "3_2116697064952430592",
+              "start": 93,
+              "url": "https://t.co/wGyGGtAflT"
+            },
+            {
+              "display_url": "x.com/LwrDHYyuxR2249…",
+              "end": 140,
+              "expanded_url": "https://twitter.com/LwrDHYyuxR22499/status/2116391476083171780",
+              "start": 117,
+              "url": "https://t.co/m9Dpd2BN2y"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116697070853906831",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116697064952430592"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 16,
+          "impression_count": 16554,
+          "like_count": 506,
+          "quote_count": 5,
+          "reply_count": 70,
+          "retweet_count": 40
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116391476083171780",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我的钱流向了可能是今生最有意义的地方\n你们觉得5w多吗，一个能威胁到亿级别的产业的人居然缺区区5w\n或许这就是正义吧\n就算哪天你们放弃了也没有人有资格苛责你们，因为你们走了所有人前面。 https://t.co/wGyGGtAflT https://t.co/m9Dpd2BN2y"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-07-24T14:32:49.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "FR",
+              "full_name": "France",
+              "geo": {
+                "coordinates": [
+                  2.0,
+                  46.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "UoN | Chemistry and Biomedical Engineering | Deutsch／Français／English／中文 | 里号@Rika202601｜❤️@OnlyFoFemboy ｜https://t.co/SkIEbWWWI1",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 88,
+                "start": 77,
+                "username": "Rika202601"
+              },
+              {
+                "end": 104,
+                "start": 91,
+                "username": "OnlyFoFemboy"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/rika10709",
+                "end": 129,
+                "expanded_url": "https://ngl.link/rika10709",
+                "start": 106,
+                "url": "https://t.co/SkIEbWWWI1"
+              }
+            ]
+          }
+        },
+        "id": "1418942200457662477",
+        "is_identity_verified": false,
+        "location": "France",
+        "most_recent_tweet_id": "2116846933184561404",
+        "name": "Rika☁️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1418942200457662477/1791201732",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1999113442435756032/U0INDL6a_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7636,
+          "following_count": 3799,
+          "like_count": 88865,
+          "listed_count": 9,
+          "media_count": 511,
+          "tweet_count": 11022
+        },
+        "url": "",
+        "username": "Rikka_Ela",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-12-04T12:27:49.000Z",
+        "description": "",
+        "id": "1069931275698335744",
+        "is_identity_verified": false,
+        "location": "浙江",
+        "most_recent_tweet_id": "2116807778492932154",
+        "name": "TponS",
+        "pinned_tweet_id": "2072316487369445686",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1069931275698335744/1792834493",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109848933468168192/2fh7L4O7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 21282,
+          "following_count": 371,
+          "like_count": 6129,
+          "listed_count": 130,
+          "media_count": 765,
+          "tweet_count": 7414
+        },
+        "url": "",
+        "username": "TponyS_xiaoma",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-02-05T21:30:30.000Z",
+        "description": "02年MtF-X/筹备hrt中，祝自己come out顺利/留学香港/INFP-T兼谱系障碍兼轻度焦虑性抑郁，负能量警告/不键政，不发黄",
+        "id": "1622346900824522752",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2116838351060013516",
+        "name": "MiattaLeon🌹🏳️‍⚧️🌳🌺🌊",
+        "pinned_tweet_id": "1666442104552275969",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1622346900824522752/1678104828",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1625844243708403713/DHBDCWDo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2880,
+          "following_count": 5791,
+          "like_count": 367877,
+          "listed_count": 13,
+          "media_count": 965,
+          "tweet_count": 65173
+        },
+        "url": "",
+        "username": "Miatta_Leon",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

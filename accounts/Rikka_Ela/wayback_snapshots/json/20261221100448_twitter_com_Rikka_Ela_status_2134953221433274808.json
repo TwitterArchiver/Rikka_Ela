@@ -1,0 +1,333 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1418942200457662477",
+    "conversation_id": "2134952164804161758",
+    "created_at": "2026-12-21T10:04:48.000Z",
+    "display_text_range": [
+      11,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-21T11:04:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2134953221433274808"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1888920744836685825",
+          "start": 0,
+          "username": "Alier1009"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2134953221433274808",
+    "in_reply_to_user_id": "1888920744836685825",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2134952164804161758",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "following",
+    "text": "@Alier1009 ？这期末考的怕不是有点多哦（"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1418942200457662477",
+        "conversation_id": "2134952164804161758",
+        "created_at": "2026-12-21T10:04:48.000Z",
+        "display_text_range": [
+          11,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-21T11:04:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2134953221433274808"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1888920744836685825",
+              "start": 0,
+              "username": "Alier1009"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134953221433274808",
+        "in_reply_to_user_id": "1888920744836685825",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134952164804161758",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "following",
+        "text": "@Alier1009 ？这期末考的怕不是有点多哦（"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1888920744836685825",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Science",
+              "id": "854692455005921281",
+              "name": "Science"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Biology",
+              "id": "847896837532995585",
+              "name": "Biology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Chemistry",
+              "id": "847896929698668544",
+              "name": "Chemistry"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Science",
+              "id": "854692455005921281",
+              "name": "Science"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1354506022979686400",
+              "name": "Microbiology"
+            }
+          },
+          {
+            "domain": {
+              "description": "for all fields of study, e.g., futurology, microbiology ",
+              "id": "164",
+              "name": "Fields of study"
+            },
+            "entity": {
+              "description": "Science",
+              "id": "854692455005921281",
+              "name": "Science"
+            }
+          }
+        ],
+        "conversation_id": "2134952164804161758",
+        "created_at": "2026-12-21T10:00:36.000Z",
+        "display_text_range": [
+          0,
+          124
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-21T11:00:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2134952164804161758"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/rikka_ela/stat…",
+              "end": 148,
+              "expanded_url": "https://twitter.com/rikka_ela/status/2134939234616422833",
+              "start": 125,
+              "url": "https://t.co/W9IVBuU1n0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134952164804161758",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134939234616422833",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "following",
+        "text": "GPT，我是一位刚上一年级的小学生，最近对生物化学与酶工程、细胞工程、生物统计学、普通生物学、微生物学的内容非常感兴趣，上网自己搜索了一些课件，现已上传给你，请你用最直白，最简洁，不需要任何生化基础知识，只要是会识字的人就能明白的语言教会我这些内容 https://t.co/W9IVBuU1n0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-07-24T14:32:49.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "FR",
+              "full_name": "France",
+              "geo": {
+                "coordinates": [
+                  2.0,
+                  46.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "UoN | Chemistry and Biomedical Engineering | Deutsch／Français／English／中文 | 里号@Rika202601｜❤️@OnlyFoFemboy ｜https://t.co/SkIEbWWWI1",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 88,
+                "start": 77,
+                "username": "Rika202601"
+              },
+              {
+                "end": 104,
+                "start": 91,
+                "username": "OnlyFoFemboy"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/rika10709",
+                "end": 129,
+                "expanded_url": "https://ngl.link/rika10709",
+                "start": 106,
+                "url": "https://t.co/SkIEbWWWI1"
+              }
+            ]
+          }
+        },
+        "id": "1418942200457662477",
+        "is_identity_verified": false,
+        "location": "France",
+        "most_recent_tweet_id": "2134953221433274808",
+        "name": "Rika☁️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1418942200457662477/1791201732",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117651099922419712/NMfik2rX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7768,
+          "following_count": 3876,
+          "like_count": 92337,
+          "listed_count": 11,
+          "media_count": 568,
+          "tweet_count": 11829
+        },
+        "url": "",
+        "username": "Rikka_Ela",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-10T11:59:47.000Z",
+        "description": "哦哦你说的对\n会有莫名其妙内容出现",
+        "id": "1888920744836685825",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2134952164804161758",
+        "name": "LLLLLi",
+        "pinned_tweet_id": "2106719581448671550",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1888920744836685825/1794298549",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120729877943136256/TBEVHVHT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 76,
+          "following_count": 372,
+          "like_count": 2585,
+          "listed_count": 0,
+          "media_count": 47,
+          "tweet_count": 1585
+        },
+        "url": "",
+        "username": "Alier1009",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

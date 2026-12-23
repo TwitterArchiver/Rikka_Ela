@@ -1,0 +1,340 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1418942200457662477",
+    "conversation_id": "2107034470750818717",
+    "created_at": "2026-10-07T11:08:01.000Z",
+    "display_text_range": [
+      42,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-07T12:08:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107790040390832187"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1611322522670346241",
+          "start": 0,
+          "username": "caixiayu1hao"
+        },
+        {
+          "end": 24,
+          "id": "754811227587670016",
+          "start": 14,
+          "username": "zeeang911"
+        },
+        {
+          "end": 41,
+          "id": "1867390653358891008",
+          "start": 25,
+          "username": "banzhaobo040316"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107790040390832187",
+    "in_reply_to_user_id": "1611322522670346241",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107477047496859862",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@caixiayu1hao @zeeang911 @banzhaobo040316 笑死我了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1418942200457662477",
+        "conversation_id": "2107034470750818717",
+        "created_at": "2026-10-07T11:08:01.000Z",
+        "display_text_range": [
+          42,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T12:08:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107790040390832187"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1611322522670346241",
+              "start": 0,
+              "username": "caixiayu1hao"
+            },
+            {
+              "end": 24,
+              "id": "754811227587670016",
+              "start": 14,
+              "username": "zeeang911"
+            },
+            {
+              "end": 41,
+              "id": "1867390653358891008",
+              "start": 25,
+              "username": "banzhaobo040316"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107790040390832187",
+        "in_reply_to_user_id": "1611322522670346241",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107477047496859862",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@caixiayu1hao @zeeang911 @banzhaobo040316 笑死我了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1611322522670346241",
+        "conversation_id": "2107034470750818717",
+        "created_at": "2026-10-06T14:24:17.000Z",
+        "display_text_range": [
+          28,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T15:24:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107477047496859862"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "754811227587670016",
+              "start": 0,
+              "username": "zeeang911"
+            },
+            {
+              "end": 27,
+              "id": "1867390653358891008",
+              "start": 11,
+              "username": "banzhaobo040316"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107477047496859862",
+        "in_reply_to_user_id": "754811227587670016",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3355,
+          "like_count": 56,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107470679100813691",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@zeeang911 @banzhaobo040316 可是我没有积极"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-07-24T14:32:49.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "FR",
+              "full_name": "France",
+              "geo": {
+                "coordinates": [
+                  2.0,
+                  46.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "UoN | Chemistry and Biomedical Engineering | Deutsch／Français／English／中文 | 里号@Rika202601｜❤️@OnlyFoFemboy ｜https://t.co/SkIEbWWWI1",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 88,
+                "start": 77,
+                "username": "Rika202601"
+              },
+              {
+                "end": 104,
+                "start": 91,
+                "username": "OnlyFoFemboy"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/rika10709",
+                "end": 129,
+                "expanded_url": "https://ngl.link/rika10709",
+                "start": 106,
+                "url": "https://t.co/SkIEbWWWI1"
+              }
+            ]
+          }
+        },
+        "id": "1418942200457662477",
+        "is_identity_verified": false,
+        "location": "France",
+        "most_recent_tweet_id": "2107790040390832187",
+        "name": "Rika☁️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1418942200457662477/1791201732",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1999113442435756032/U0INDL6a_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7048,
+          "following_count": 3784,
+          "like_count": 87530,
+          "listed_count": 8,
+          "media_count": 488,
+          "tweet_count": 10596
+        },
+        "url": "",
+        "username": "Rikka_Ela",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-01-06T11:23:30.000Z",
+        "description": "关注我，带你了解更多理财小知识",
+        "id": "1611322522670346241",
+        "is_identity_verified": false,
+        "location": "过🚪不退",
+        "most_recent_tweet_id": "2107774707856708044",
+        "name": "才下雨",
+        "pinned_tweet_id": "2095939215779303877",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1611322522670346241/1752947383",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099486745159180288/RgVIn7eg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7371,
+          "following_count": 394,
+          "like_count": 4961,
+          "listed_count": 7,
+          "media_count": 557,
+          "tweet_count": 11057
+        },
+        "url": "",
+        "username": "caixiayu1hao",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-07-17T22:53:15.000Z",
+        "description": "",
+        "id": "754811227587670016",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107787462802333844",
+        "name": "Zeeang",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1142313065817370625/x80oyhb7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 354,
+          "following_count": 375,
+          "like_count": 4630,
+          "listed_count": 0,
+          "media_count": 10,
+          "tweet_count": 1464
+        },
+        "url": "",
+        "username": "zeeang911",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-13T02:07:45.000Z",
+        "description": "一个好色的人",
+        "id": "1867390653358891008",
+        "is_identity_verified": false,
+        "location": "United States",
+        "most_recent_tweet_id": "2107698349059236037",
+        "name": "班兆博",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1867390653358891008/1734068542",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1951631036762251264/U-QyB49T_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 81,
+          "following_count": 124,
+          "like_count": 527,
+          "listed_count": 1,
+          "media_count": 44,
+          "tweet_count": 342
+        },
+        "url": "",
+        "username": "banzhaobo040316",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

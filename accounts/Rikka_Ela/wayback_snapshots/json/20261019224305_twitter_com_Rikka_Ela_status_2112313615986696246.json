@@ -1,0 +1,280 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1418942200457662477",
+    "conversation_id": "2112267652177825913",
+    "created_at": "2026-10-19T22:43:05.000Z",
+    "display_text_range": [
+      11,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T23:43:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112313615986696246"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1175435877067063297",
+          "start": 0,
+          "username": "AlterKyon"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112313615986696246",
+    "in_reply_to_user_id": "1175435877067063297",
+    "lang": "qam",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112267652177825913",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@AlterKyon ？？"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1418942200457662477",
+        "conversation_id": "2112267652177825913",
+        "created_at": "2026-10-19T22:43:05.000Z",
+        "display_text_range": [
+          11,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T23:43:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112313615986696246"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1175435877067063297",
+              "start": 0,
+              "username": "AlterKyon"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112313615986696246",
+        "in_reply_to_user_id": "1175435877067063297",
+        "lang": "qam",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112267652177825913",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AlterKyon ？？"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1175435877067063297",
+        "conversation_id": "2112267652177825913",
+        "created_at": "2026-10-19T19:40:26.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T20:40:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112267652177825913"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/0xTheo520/stat…",
+              "end": 27,
+              "expanded_url": "https://twitter.com/0xTheo520/status/2112112605175402869",
+              "start": 4,
+              "url": "https://t.co/tuJ7sZnCS7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112267652177825913",
+        "lang": "qst",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 145,
+          "impression_count": 33098,
+          "like_count": 905,
+          "quote_count": 0,
+          "reply_count": 26,
+          "retweet_count": 13
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112112605175402869",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "bro https://t.co/tuJ7sZnCS7"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-07-24T14:32:49.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "FR",
+              "full_name": "France",
+              "geo": {
+                "coordinates": [
+                  2.0,
+                  46.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "UoN | Chemistry and Biomedical Engineering | Deutsch／Français／English／中文 | 里号@Rika202601｜❤️@OnlyFoFemboy ｜https://t.co/SkIEbWWWI1",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 88,
+                "start": 77,
+                "username": "Rika202601"
+              },
+              {
+                "end": 104,
+                "start": 91,
+                "username": "OnlyFoFemboy"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/rika10709",
+                "end": 129,
+                "expanded_url": "https://ngl.link/rika10709",
+                "start": 106,
+                "url": "https://t.co/SkIEbWWWI1"
+              }
+            ]
+          }
+        },
+        "id": "1418942200457662477",
+        "is_identity_verified": false,
+        "location": "France",
+        "most_recent_tweet_id": "2112313615986696246",
+        "name": "Rika☁️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1418942200457662477/1791201732",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1999113442435756032/U0INDL6a_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7252,
+          "following_count": 3793,
+          "like_count": 88091,
+          "listed_count": 8,
+          "media_count": 500,
+          "tweet_count": 10833
+        },
+        "url": "",
+        "username": "Rikka_Ela",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-09-21T15:45:38.000Z",
+        "description": "nsfw, draws whatever, no comms,\ninq: alterkyon56@gmail.com,\nsupport me below so I can draw more smut :)\nhttps://t.co/DgKG4AfnUH, https://t.co/81pCM1XxD3",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "subscribestar.com/alterkyon",
+                "end": 127,
+                "expanded_url": "http://subscribestar.com/alterkyon",
+                "start": 104,
+                "url": "https://t.co/DgKG4AfnUH"
+              },
+              {
+                "display_url": "patreon.com/alterkyon",
+                "end": 152,
+                "expanded_url": "http://patreon.com/alterkyon",
+                "start": 129,
+                "url": "https://t.co/81pCM1XxD3"
+              }
+            ]
+          }
+        },
+        "id": "1175435877067063297",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112294221701087654",
+        "name": "🐟ALTERKYON",
+        "pinned_tweet_id": "2112235600615207107",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1175435877067063297/1781350432",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097806443676397568/8hSG-NmR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 547274,
+          "following_count": 1905,
+          "like_count": 50389,
+          "listed_count": 1818,
+          "media_count": 989,
+          "tweet_count": 12043
+        },
+        "url": "",
+        "username": "AlterKyon",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,391 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1418942200457662477",
+    "conversation_id": "2133764831006306376",
+    "created_at": "2026-12-18T03:42:25.000Z",
+    "display_text_range": [
+      25,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-18T04:42:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133769831245550075"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1332566519113412609",
+          "start": 0,
+          "username": "NaginoHidari"
+        },
+        {
+          "end": 24,
+          "id": "1888920744836685825",
+          "start": 14,
+          "username": "Alier1009"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133769831245550075",
+    "in_reply_to_user_id": "1332566519113412609",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133764831006306376",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@NaginoHidari @Alier1009 只许州官放火 不许百姓点灯的来了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1418942200457662477",
+        "conversation_id": "2133764831006306376",
+        "created_at": "2026-12-18T03:42:25.000Z",
+        "display_text_range": [
+          25,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T04:42:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133769831245550075"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1332566519113412609",
+              "start": 0,
+              "username": "NaginoHidari"
+            },
+            {
+              "end": 24,
+              "id": "1888920744836685825",
+              "start": 14,
+              "username": "Alier1009"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133769831245550075",
+        "in_reply_to_user_id": "1332566519113412609",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133764831006306376",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@NaginoHidari @Alier1009 只许州官放火 不许百姓点灯的来了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1332566519113412609",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1412579054855671809",
+              "name": "Google Innovation"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Science",
+              "id": "854692455005921281",
+              "name": "Science"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Biology",
+              "id": "847896837532995585",
+              "name": "Biology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Biology",
+              "id": "847896837532995585",
+              "name": "Biology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Science",
+              "id": "854692455005921281",
+              "name": "Science"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "2089731543006613504",
+              "name": "test (us,en)"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "2089732538029793280",
+              "name": "test (other,en)"
+            }
+          }
+        ],
+        "conversation_id": "2133764831006306376",
+        "created_at": "2026-12-18T03:22:33.000Z",
+        "display_text_range": [
+          0,
+          87
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T04:22:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133764831006306376"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/AnthropicAI/st…",
+              "end": 111,
+              "expanded_url": "https://twitter.com/AnthropicAI/status/2133613460378243115",
+              "start": 88,
+              "url": "https://t.co/51iir8igZ9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133764831006306376",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 24,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133613460378243115",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我完全支持AI橄榄生物学界\n但是唯独不能是你A/\n一方面严格限制一般用户的生物学研究，另一方面自己疯狂挖掘数据，试图独占AI时代的生物研究能力。\n不好意思，但我只希望A/你死 https://t.co/51iir8igZ9"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-07-24T14:32:49.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "FR",
+              "full_name": "France",
+              "geo": {
+                "coordinates": [
+                  2.0,
+                  46.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "UoN | Chemistry and Biomedical Engineering | Deutsch／Français／English／中文 | 里号@Rika202601｜❤️@OnlyFoFemboy ｜https://t.co/SkIEbWWWI1",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 88,
+                "start": 77,
+                "username": "Rika202601"
+              },
+              {
+                "end": 104,
+                "start": 91,
+                "username": "OnlyFoFemboy"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/rika10709",
+                "end": 129,
+                "expanded_url": "https://ngl.link/rika10709",
+                "start": 106,
+                "url": "https://t.co/SkIEbWWWI1"
+              }
+            ]
+          }
+        },
+        "id": "1418942200457662477",
+        "is_identity_verified": false,
+        "location": "France",
+        "most_recent_tweet_id": "2133769831245550075",
+        "name": "Rika☁️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1418942200457662477/1791201732",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117651099922419712/NMfik2rX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7761,
+          "following_count": 3861,
+          "like_count": 92043,
+          "listed_count": 9,
+          "media_count": 563,
+          "tweet_count": 11760
+        },
+        "url": "",
+        "username": "Rikka_Ela",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-11-28T06:06:41.000Z",
+        "description": "我完成了我的历史使命，隐入尘烟",
+        "id": "1332566519113412609",
+        "is_identity_verified": false,
+        "location": "Osaka-fu, Japan",
+        "most_recent_tweet_id": "2133769828616098048",
+        "name": "塔塔_仏😇😇",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1332566519113412609/1695102748",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1332566804405764096/RtrftSY6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1689,
+          "following_count": 414,
+          "like_count": 7058,
+          "listed_count": 6,
+          "media_count": 280,
+          "tweet_count": 6685
+        },
+        "url": "",
+        "username": "NaginoHidari",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-10T11:59:47.000Z",
+        "description": "哦哦你说的对\n会有莫名其妙内容出现",
+        "id": "1888920744836685825",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2133769286166643157",
+        "name": "LLLLLi",
+        "pinned_tweet_id": "2106719581448671550",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1888920744836685825/1794298549",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120729877943136256/TBEVHVHT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 77,
+          "following_count": 370,
+          "like_count": 2521,
+          "listed_count": 0,
+          "media_count": 46,
+          "tweet_count": 1543
+        },
+        "url": "",
+        "username": "Alier1009",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

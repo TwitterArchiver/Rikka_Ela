@@ -1,0 +1,362 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1418942200457662477",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Philosophy",
+          "id": "1047111740322865153",
+          "name": "Philosophy"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Science",
+          "id": "854692455005921281",
+          "name": "Science"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Philosophy",
+          "id": "1047111740322865153",
+          "name": "Philosophy"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1278093262406815744",
+          "name": "Fields of study"
+        }
+      }
+    ],
+    "conversation_id": "2124536743013875777",
+    "created_at": "2026-11-22T16:13:26.000Z",
+    "display_text_range": [
+      0,
+      146
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T17:13:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124536743013875777"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/lianyu_officia…",
+          "end": 170,
+          "expanded_url": "https://twitter.com/lianyu_official/status/2124518195222745423",
+          "start": 147,
+          "url": "https://t.co/LTICI4vYLT"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124536743013875777",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124518195222745423",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "？其实是AI已经聪明到把纯脑力劳动没有湿实验的高客观性学科基本杀干净了（CS Math Physics相关），但是哲学 人类学 商科这类由于建立于人类社会关系上/主观性较强逃过一劫 而什么化学 生物 BME 材料这类则因为现在的具身智能技术还太低级所以还需要疯狂原始人在实验室做实验逃过一劫🤡 https://t.co/LTICI4vYLT"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1418942200457662477",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Philosophy",
+              "id": "1047111740322865153",
+              "name": "Philosophy"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Science",
+              "id": "854692455005921281",
+              "name": "Science"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Philosophy",
+              "id": "1047111740322865153",
+              "name": "Philosophy"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1278093262406815744",
+              "name": "Fields of study"
+            }
+          }
+        ],
+        "conversation_id": "2124536743013875777",
+        "created_at": "2026-11-22T16:13:26.000Z",
+        "display_text_range": [
+          0,
+          146
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T17:13:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124536743013875777"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/lianyu_officia…",
+              "end": 170,
+              "expanded_url": "https://twitter.com/lianyu_official/status/2124518195222745423",
+              "start": 147,
+              "url": "https://t.co/LTICI4vYLT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124536743013875777",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124518195222745423",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "？其实是AI已经聪明到把纯脑力劳动没有湿实验的高客观性学科基本杀干净了（CS Math Physics相关），但是哲学 人类学 商科这类由于建立于人类社会关系上/主观性较强逃过一劫 而什么化学 生物 BME 材料这类则因为现在的具身智能技术还太低级所以还需要疯狂原始人在实验室做实验逃过一劫🤡 https://t.co/LTICI4vYLT"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1431992822",
+        "conversation_id": "2124518195222745423",
+        "created_at": "2026-11-22T14:59:44.000Z",
+        "display_text_range": [
+          0,
+          153
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T15:59:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124518195222745423"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "28940967",
+              "start": 3,
+              "username": "lidangzzz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124518195222745423",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {
+            "mentions": [
+              {
+                "end": 13,
+                "id": "28940967",
+                "start": 3,
+                "username": "lidangzzz"
+              }
+            ]
+          },
+          "text": "立党（@lidangzzz）建议高考600分以上的人都去读计算机，认为生物医学工程（BME）冷门、垃圾专业。这种论调很像当年的张雪峰式“热门专业论”——只看当下红海，不看未来供需与产业演进。红海从来不是一成不变的。2000年前后，国产芯片行业就业很差，工资低、人才流失严重，很多人觉得“芯片没前途”；二十多年后，在国家战略与市场需求双重驱动下，芯片研发岗薪资大幅上涨，高端人才极度紧缺。BME今天的处境，与当年的芯片高度相似，而CS正走在土木曾经的路上。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 560,
+          "like_count": 7,
+          "quote_count": 1,
+          "reply_count": 3,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "立党（@lidangzzz）建议高考600分以上的人都去读计算机，认为生物医学工程（BME）冷门、垃圾专业。这种论调很像当年的张雪峰式“热门专业论”——只看当下红海，不看未来供需与产业演进。红海从来不是一成不变的。2000年前后，国产芯片行业就业很差，工资低、人才流失严重，很多人觉得“芯片没前途”；二十多"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-07-24T14:32:49.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "FR",
+              "full_name": "France",
+              "geo": {
+                "coordinates": [
+                  2.0,
+                  46.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "UoN | Chemistry and Biomedical Engineering | Deutsch／Français／English／中文 | 里号@Rika202601｜❤️@OnlyFoFemboy ｜https://t.co/SkIEbWWWI1",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 88,
+                "start": 77,
+                "username": "Rika202601"
+              },
+              {
+                "end": 104,
+                "start": 91,
+                "username": "OnlyFoFemboy"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/rika10709",
+                "end": 129,
+                "expanded_url": "https://ngl.link/rika10709",
+                "start": 106,
+                "url": "https://t.co/SkIEbWWWI1"
+              }
+            ]
+          }
+        },
+        "id": "1418942200457662477",
+        "is_identity_verified": false,
+        "location": "France",
+        "most_recent_tweet_id": "2124536743013875777",
+        "name": "Rika☁️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1418942200457662477/1791201732",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117651099922419712/NMfik2rX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7654,
+          "following_count": 3826,
+          "like_count": 90653,
+          "listed_count": 9,
+          "media_count": 538,
+          "tweet_count": 11376
+        },
+        "url": "",
+        "username": "Rikka_Ela",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-05-16T02:37:16.000Z",
+        "description": "Here's lianyu-chan!!!🥳🥳🥳|Cityuhk Bachelor student |major in BME|Vtuber on bilibili |English/中國語|日本語勉強❤️❤️|hoping to find out everyone's true happiness🥹🥹🥹",
+        "id": "1431992822",
+        "is_identity_verified": false,
+        "location": "HONG KONG, China",
+        "most_recent_tweet_id": "2124525994661081571",
+        "name": "怜雨_official",
+        "pinned_tweet_id": "2117888181668630544",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1431992822/1793767310",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117839712908193792/rKAr2wsg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1363,
+          "following_count": 1713,
+          "like_count": 26904,
+          "listed_count": 6,
+          "media_count": 158,
+          "tweet_count": 3975
+        },
+        "url": "",
+        "username": "lianyu_official",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

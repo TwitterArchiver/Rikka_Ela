@@ -1,0 +1,358 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2106135961012695041"
+      ],
+      "media_source_tweet_id": [
+        "2106135974728073394"
+      ]
+    },
+    "author_id": "1418942200457662477",
+    "conversation_id": "2106407424152473776",
+    "created_at": "2026-10-03T15:33:59.000Z",
+    "display_text_range": [
+      0,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-03T16:33:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106407424152473776"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "771380678344708096",
+          "start": 3,
+          "username": "WhereTrueLoveIs"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/SxLjMk4c7H",
+          "end": 44,
+          "expanded_url": "https://x.com/WhereTrueLoveIs/status/2106135974728073394/photo/1",
+          "media_key": "3_2106135961012695041",
+          "start": 21,
+          "url": "https://t.co/SxLjMk4c7H"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106407424152473776",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2106135961012695041"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1190
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106135974728073394",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @WhereTrueLoveIs: https://t.co/SxLjMk4c7H"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 736,
+        "media_key": "3_2106135961012695041",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTp_f2zWcAEtcF9.jpg",
+        "width": 736
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106135961012695041"
+          ],
+          "media_source_tweet_id": [
+            "2106135974728073394"
+          ]
+        },
+        "author_id": "1418942200457662477",
+        "conversation_id": "2106407424152473776",
+        "created_at": "2026-10-03T15:33:59.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T16:33:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106407424152473776"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "771380678344708096",
+              "start": 3,
+              "username": "WhereTrueLoveIs"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/SxLjMk4c7H",
+              "end": 44,
+              "expanded_url": "https://x.com/WhereTrueLoveIs/status/2106135974728073394/photo/1",
+              "media_key": "3_2106135961012695041",
+              "start": 21,
+              "url": "https://t.co/SxLjMk4c7H"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106407424152473776",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2106135961012695041"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1190
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106135974728073394",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @WhereTrueLoveIs: https://t.co/SxLjMk4c7H"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106135961012695041"
+          ]
+        },
+        "author_id": "771380678344708096",
+        "conversation_id": "2106135974728073394",
+        "created_at": "2026-10-02T21:35:21.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-02T22:35:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106135974728073394"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/SxLjMk4c7H",
+              "end": 23,
+              "expanded_url": "https://x.com/WhereTrueLoveIs/status/2106135974728073394/photo/1",
+              "media_key": "3_2106135961012695041",
+              "start": 0,
+              "url": "https://t.co/SxLjMk4c7H"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106135974728073394",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2106135961012695041"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 711,
+          "impression_count": 155791,
+          "like_count": 13510,
+          "quote_count": 68,
+          "reply_count": 38,
+          "retweet_count": 1190
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/SxLjMk4c7H"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-07-24T14:32:49.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "FR",
+              "full_name": "France",
+              "geo": {
+                "coordinates": [
+                  2.0,
+                  46.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "UoN | Chemistry and Biomedical Engineering | Deutsch／Français／English／中文 | 里号@Rika202601｜❤️@OnlyFoFemboy ｜https://t.co/SkIEbWWWI1",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 88,
+                "start": 77,
+                "username": "Rika202601"
+              },
+              {
+                "end": 104,
+                "start": 91,
+                "username": "OnlyFoFemboy"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/rika10709",
+                "end": 129,
+                "expanded_url": "https://ngl.link/rika10709",
+                "start": 106,
+                "url": "https://t.co/SkIEbWWWI1"
+              }
+            ]
+          }
+        },
+        "id": "1418942200457662477",
+        "is_identity_verified": false,
+        "location": "France",
+        "most_recent_tweet_id": "2106407424152473776",
+        "name": "Rika☁️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1418942200457662477/1700665945",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1999113442435756032/U0INDL6a_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7025,
+          "following_count": 3775,
+          "like_count": 87242,
+          "listed_count": 8,
+          "media_count": 484,
+          "tweet_count": 10527
+        },
+        "url": "",
+        "username": "Rikka_Ela",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-09-01T16:14:20.000Z",
+        "description": "Queer married couple with a lot of love, 2 terriers, & a bossy cat. \nhttps://t.co/X1eRLhJhvV \n 🏳️‍⚧️Declan He/him  🌈 Zan She/They\n\n#trans #LGBTQIA #Dogs",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 137,
+                "start": 131,
+                "tag": "trans"
+              },
+              {
+                "end": 146,
+                "start": 138,
+                "tag": "LGBTQIA"
+              },
+              {
+                "end": 152,
+                "start": 147,
+                "tag": "Dogs"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "wheretrueloveis.com",
+                "end": 92,
+                "expanded_url": "http://wheretrueloveis.com",
+                "start": 69,
+                "url": "https://t.co/X1eRLhJhvV"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "wheretrueloveis.com",
+                "end": 23,
+                "expanded_url": "http://www.wheretrueloveis.com",
+                "start": 0,
+                "url": "https://t.co/oCZuaBjuBS"
+              }
+            ]
+          }
+        },
+        "id": "771380678344708096",
+        "is_identity_verified": false,
+        "location": "United States",
+        "most_recent_tweet_id": "2106136335786319874",
+        "name": "🌈The Where True Love is Movement 🏳️‍⚧️",
+        "pinned_tweet_id": "2076653817492369416",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/771380678344708096/1731836482",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2014101390042238976/p8D9K9XD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 21355,
+          "following_count": 7689,
+          "like_count": 133919,
+          "listed_count": 192,
+          "media_count": 42171,
+          "tweet_count": 103798
+        },
+        "url": "https://t.co/oCZuaBjuBS",
+        "username": "WhereTrueLoveIs",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,415 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1418942200457662477",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "id": "1488899086925242369",
+          "name": "Hunter Schafer"
+        }
+      },
+      {
+        "domain": {
+          "description": "An actor or actress in the world, like Kate Winslet or Leonardo DiCaprio",
+          "id": "56",
+          "name": "Actor"
+        },
+        "entity": {
+          "id": "1488899086925242369",
+          "name": "Hunter Schafer"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1488899086925242369",
+          "name": "Hunter Schafer"
+        }
+      }
+    ],
+    "conversation_id": "2122498142335627528",
+    "created_at": "2026-11-17T01:12:45.000Z",
+    "display_text_range": [
+      0,
+      8
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T02:12:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122498142335627528"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/itachi_clips_/…",
+          "end": 32,
+          "expanded_url": "https://twitter.com/itachi_clips_/status/2121953361163370544",
+          "start": 9,
+          "url": "https://t.co/nBu0wWH5Tf"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122498142335627528",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121953361163370544",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "😭😭😭怎么办…. https://t.co/nBu0wWH5Tf"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 55700,
+        "height": 720,
+        "media_key": "13_2121953236756135936",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2121953236756135936/img/_FIE4zSc4Xfe8Mhv.jpg",
+        "public_metrics": {
+          "view_count": 1018710
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121953236756135936/vid/avc1/470x270/b3CjhjmbvawtfWWi.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121953236756135936/vid/avc1/628x360/JClj4WHH2EVRM3FV.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121953236756135936/vid/avc1/1258x720/9LeAbHCSy31QoUlg.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2121953236756135936/pl/Xq6BK8_T5vMFuLNS.m3u8"
+          }
+        ],
+        "width": 1258
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1418942200457662477",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1488899086925242369",
+              "name": "Hunter Schafer"
+            }
+          },
+          {
+            "domain": {
+              "description": "An actor or actress in the world, like Kate Winslet or Leonardo DiCaprio",
+              "id": "56",
+              "name": "Actor"
+            },
+            "entity": {
+              "id": "1488899086925242369",
+              "name": "Hunter Schafer"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1488899086925242369",
+              "name": "Hunter Schafer"
+            }
+          }
+        ],
+        "conversation_id": "2122498142335627528",
+        "created_at": "2026-11-17T01:12:45.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T02:12:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122498142335627528"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/itachi_clips_/…",
+              "end": 32,
+              "expanded_url": "https://twitter.com/itachi_clips_/status/2121953361163370544",
+              "start": 9,
+              "url": "https://t.co/nBu0wWH5Tf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122498142335627528",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121953361163370544",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "😭😭😭怎么办…. https://t.co/nBu0wWH5Tf"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2121953236756135936"
+          ]
+        },
+        "author_id": "2003036734297358336",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1488899086925242369",
+              "name": "Hunter Schafer"
+            }
+          },
+          {
+            "domain": {
+              "description": "An actor or actress in the world, like Kate Winslet or Leonardo DiCaprio",
+              "id": "56",
+              "name": "Actor"
+            },
+            "entity": {
+              "id": "1488899086925242369",
+              "name": "Hunter Schafer"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1488899086925242369",
+              "name": "Hunter Schafer"
+            }
+          }
+        ],
+        "conversation_id": "2121953361163370544",
+        "created_at": "2026-11-15T13:07:59.000Z",
+        "display_text_range": [
+          0,
+          276
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T14:07:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121953361163370544"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/0AFkqJSrcH",
+              "end": 300,
+              "expanded_url": "https://x.com/itachi_clips_/status/2121953361163370544/video/1",
+              "media_key": "13_2121953236756135936",
+              "start": 277,
+              "url": "https://t.co/0AFkqJSrcH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121953361163370544",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2121953236756135936"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "Hunter Schafer reveals some cis women she hooked up with expected her to “perform like a man” because she’s transgender and has a pnnis.\n\n“I’ve had hookups with cis women who wanted me to fcck them like a guy, and it’s because I have a dck.”\n\n“But then you find cis people who understand and just get it. That’s what was so amazing about my ex-boyfriend. From the get go, it was never a f*cking problem.”\n\n“He saw me exactly for who I was, which is amazing.”"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2367,
+          "impression_count": 2918328,
+          "like_count": 8138,
+          "quote_count": 65,
+          "reply_count": 173,
+          "retweet_count": 208
+        },
+        "reply_settings": "everyone",
+        "text": "Hunter Schafer reveals some cis women she hooked up with expected her to “perform like a man” because she’s transgender and has a pnnis.\n\n“I’ve had hookups with cis women who wanted me to fcck them like a guy, and it’s because I have a dck.”\n\n“But then you find cis people who https://t.co/0AFkqJSrcH"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-07-24T14:32:49.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "FR",
+              "full_name": "France",
+              "geo": {
+                "coordinates": [
+                  2.0,
+                  46.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "UoN | Chemistry and Biomedical Engineering | Deutsch／Français／English／中文 | 里号@Rika202601｜❤️@OnlyFoFemboy ｜https://t.co/SkIEbWWWI1",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 88,
+                "start": 77,
+                "username": "Rika202601"
+              },
+              {
+                "end": 104,
+                "start": 91,
+                "username": "OnlyFoFemboy"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/rika10709",
+                "end": 129,
+                "expanded_url": "https://ngl.link/rika10709",
+                "start": 106,
+                "url": "https://t.co/SkIEbWWWI1"
+              }
+            ]
+          }
+        },
+        "id": "1418942200457662477",
+        "is_identity_verified": false,
+        "location": "France",
+        "most_recent_tweet_id": "2122498142335627528",
+        "name": "Rika☁️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1418942200457662477/1791201732",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117651099922419712/NMfik2rX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7656,
+          "following_count": 3826,
+          "like_count": 90199,
+          "listed_count": 9,
+          "media_count": 534,
+          "tweet_count": 11282
+        },
+        "url": "",
+        "username": "Rikka_Ela",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-22T09:36:12.000Z",
+        "description": "Clips||Pods||Sponsored by\n@castlearena || dm for plomo and notice",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 38,
+                "start": 26,
+                "username": "castlearena"
+              }
+            ]
+          }
+        },
+        "id": "2003036734297358336",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122382096798773441",
+        "name": "uchiha",
+        "pinned_tweet_id": "2109184038598504590",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2003036734297358336/1788272079",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2094790996659675136/54cyqSo9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11046,
+          "following_count": 710,
+          "like_count": 2944,
+          "listed_count": 3,
+          "media_count": 158,
+          "tweet_count": 1086
+        },
+        "url": "",
+        "username": "itachi_clips_",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

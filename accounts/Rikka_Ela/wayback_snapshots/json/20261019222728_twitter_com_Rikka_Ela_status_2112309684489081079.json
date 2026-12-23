@@ -1,0 +1,364 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1418942200457662477",
+    "conversation_id": "2112271608790614467",
+    "created_at": "2026-10-19T22:27:28.000Z",
+    "display_text_range": [
+      13,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T23:27:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112309684489081079"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1607023699877847040",
+          "start": 0,
+          "username": "justdrowren"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112309684489081079",
+    "in_reply_to_user_id": "1607023699877847040",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112271608790614467",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@justdrowren 可爱多啊….前有可爱多…."
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2112271603082108928",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVBL1OraoAAXnQk.jpg",
+        "width": 1536
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2112271603061133312",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVBL1OmakAAAcTH.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1418942200457662477",
+        "conversation_id": "2112271608790614467",
+        "created_at": "2026-10-19T22:27:28.000Z",
+        "display_text_range": [
+          13,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T23:27:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112309684489081079"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1607023699877847040",
+              "start": 0,
+              "username": "justdrowren"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112309684489081079",
+        "in_reply_to_user_id": "1607023699877847040",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112271608790614467",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@justdrowren 可爱多啊….前有可爱多…."
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112271603082108928",
+            "3_2112271603061133312"
+          ]
+        },
+        "author_id": "1607023699877847040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974596157181954",
+              "name": "Hospitality"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "783337372406517762",
+              "name": "Online Services - Hospitality"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10032901311",
+              "name": "Airbnb"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10032901311",
+              "name": "Airbnb"
+            }
+          },
+          {
+            "domain": {
+              "description": "for travel in specific places and types of travels, e.g., Venezuela travel, Spain travel, road trips",
+              "id": "163",
+              "name": "Travel"
+            },
+            "entity": {
+              "id": "1395109724786290690",
+              "name": "Travel accommodations "
+            }
+          }
+        ],
+        "conversation_id": "2112271608790614467",
+        "created_at": "2026-10-19T19:56:10.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T20:56:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112271608790614467"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/IAAWu02eK8",
+              "end": 37,
+              "expanded_url": "https://x.com/justdrowren/status/2112271608790614467/photo/1",
+              "media_key": "3_2112271603082108928",
+              "start": 14,
+              "url": "https://t.co/IAAWu02eK8"
+            },
+            {
+              "display_url": "pic.x.com/IAAWu02eK8",
+              "end": 37,
+              "expanded_url": "https://x.com/justdrowren/status/2112271608790614467/photo/1",
+              "media_key": "3_2112271603061133312",
+              "start": 14,
+              "url": "https://t.co/IAAWu02eK8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112271608790614467",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112271603082108928"
+          },
+          {
+            "media_key": "3_2112271603061133312"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 384,
+          "like_count": 15,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "住到了可爱多的Airbnb https://t.co/IAAWu02eK8"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2021-07-24T14:32:49.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "FR",
+              "full_name": "France",
+              "geo": {
+                "coordinates": [
+                  2.0,
+                  46.0
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "UoN | Chemistry and Biomedical Engineering | Deutsch／Français／English／中文 | 里号@Rika202601｜❤️@OnlyFoFemboy ｜https://t.co/SkIEbWWWI1",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 88,
+                "start": 77,
+                "username": "Rika202601"
+              },
+              {
+                "end": 104,
+                "start": 91,
+                "username": "OnlyFoFemboy"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/rika10709",
+                "end": 129,
+                "expanded_url": "https://ngl.link/rika10709",
+                "start": 106,
+                "url": "https://t.co/SkIEbWWWI1"
+              }
+            ]
+          }
+        },
+        "id": "1418942200457662477",
+        "is_identity_verified": false,
+        "location": "France",
+        "most_recent_tweet_id": "2112309684489081079",
+        "name": "Rika☁️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1418942200457662477/1791201732",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1999113442435756032/U0INDL6a_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7252,
+          "following_count": 3793,
+          "like_count": 88090,
+          "listed_count": 8,
+          "media_count": 500,
+          "tweet_count": 10832
+        },
+        "url": "",
+        "username": "Rikka_Ela",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-12-25T14:41:29.000Z",
+        "description": "人不是一种理念",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/justdrowren",
+                "end": 23,
+                "expanded_url": "http://t.me/justdrowren",
+                "start": 0,
+                "url": "https://t.co/1PvSFTNDj9"
+              }
+            ]
+          }
+        },
+        "id": "1607023699877847040",
+        "is_identity_verified": false,
+        "location": "nowhere",
+        "most_recent_tweet_id": "2112291065671929910",
+        "name": "Wren",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1607023699877847040/1762447776",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103348402650218496/Q36q_awA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 413,
+          "following_count": 317,
+          "like_count": 1144,
+          "listed_count": 2,
+          "media_count": 101,
+          "tweet_count": 649
+        },
+        "url": "https://t.co/1PvSFTNDj9",
+        "username": "justdrowren",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
